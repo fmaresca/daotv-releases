@@ -1,18 +1,18 @@
 {
     "schema":  1,
-    "versionCode":  99,
-    "versionName":  "1.49.40",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.40-vc99/DaoTV-v1.49.40-vc99.apk",
-    "sha256":  "0eb568669adf54a2568e5a1dbd0b9472fad72585c3cb8de65f89817803427019",
-    "sizeBytes":  4995222,
+    "versionCode":  100,
+    "versionName":  "1.49.41",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.41-vc100/DaoTV-v1.49.41-vc100.apk",
+    "sha256":  "0d7903ebe5a5d6fe08a9bf19729ce10b74f2f062b9b2510eb675bcedb314018b",
+    "sizeBytes":  5004942,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-21",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Check for Updates moved to top of Options \u0026 Settings on TV and Phone",
-                     "Cold-start update check runs on reopen after force-stop",
-                     "Report Bugs menu via Telegram (@fmaresca58) with stronger email/username redaction",
-                     "Includes EPG dual-auth, categories, live search, series descriptions, and favorites preservation fixes"
+                     "All TV Guide entries open the category picker",
+                     "Guide auto-refreshes and keeps last-good data",
+                     "Browse by Category fixed with tolerant parser and fallbacks",
+                     "Report Bugs focus highlight, preview, and pinned Telegram send fixed"
                  ]
 }
