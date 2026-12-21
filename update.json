@@ -1,18 +1,19 @@
 {
-    "schema":  1,
-    "versionCode":  100,
-    "versionName":  "1.49.41",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.41-vc100/DaoTV-v1.49.41-vc100.apk",
-    "sha256":  "0d7903ebe5a5d6fe08a9bf19729ce10b74f2f062b9b2510eb675bcedb314018b",
-    "sizeBytes":  5004942,
-    "minSupportedVersionCode":  0,
     "mandatory":  false,
-    "publishedAt":  "2026-12-21",
+    "minSupportedVersionCode":  0,
     "downloaderCode":  "",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.42-vc101/DaoTV-v1.49.42-vc101.apk",
     "whatsNew":  [
-                     "All TV Guide entries open the category picker",
-                     "Guide auto-refreshes and keeps last-good data",
-                     "Browse by Category fixed with tolerant parser and fallbacks",
-                     "Report Bugs focus highlight, preview, and pinned Telegram send fixed"
-                 ]
+                     "Unified all Live TV / All Channels / TV Guide entries to open the categories screen",
+                     "Browse by Category now has live text search, voice search, and Navy/Gold 3-state highlighting",
+                     "EPG parser unifies schedules + schedule with Unix-second/ISO/XMLTV timestamp normalization and keeps last-good data on refresh failure",
+                     "Upgraded Report Bugs with direct in-app Telegram Bot API delivery, 5/hr rate limiting, 4096-char diagnostics-first trimming, and offline retry queue",
+                     "Removed duplicate star icon on TV nav rail Favorite Live TV entry"
+                 ],
+    "publishedAt":  "2026-12-21",
+    "sha256":  "bb2b9ecaccaf212a90421cd5058d94af0a6669c5136e8aa244d6c96e316aea35",
+    "versionName":  "1.49.42",
+    "schema":  1,
+    "versionCode":  101,
+    "sizeBytes":  5016730
 }
