@@ -5,15 +5,18 @@
     "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.43-vc102/DaoTV-v1.49.43-vc102.apk",
     "whatsNew":  [
                      "Security: scrubbed path-embedded session tokens from getTags diagnostics URL labels",
-                     "Fixed Browse by Category cache source tracking so EPG/derived tags never overwrite or poison VOD category cache",
-                     "Phone Home now merges dated EPG (today + tomorrow) and keeps last-good channels \u0026 favorites on empty refresh",
-                     "Fixed LiveTvCategoriesActivity resume TTL so non-stale resumes update Favorites count in place without resetting focus/scroll",
-                     "Upgraded Report Bugs with exact 4096-char scrollable preview, mailto email fallback, queue dedupe/cap notice, reconnect auto-flush, and 5/hr flush rate limit"
+                     "EPG network coalescing, auth-mode memoization, and last-good disk snapshot",
+                     "Fixed Browse by Category cache source tracking so EPG/derived tags never poison VOD cache",
+                     "Phone Home merges dated EPG (today + tomorrow) and keeps last-good channels \u0026 favorites on empty refresh",
+                     "Fixed LiveTvCategoriesActivity resume TTL so focus/scroll are preserved when not stale",
+                     "Added clean Exit menu option (TV rail bottom + TV/Phone Options below Logout, Cancel default focus)",
+                     "Gold TV focus selector on AlertDialog list rows, Browse by Category, and Exit buttons",
+                     "Upgraded Report Bugs with exact 4096-char scrollable preview, mailto fallback, queue dedupe/cap notice, reconnect auto-flush, and 5/hr flush rate limit"
                  ],
     "publishedAt":  "2026-12-21",
-    "sha256":  "6c1195ad5ac0ddc2702e98afe03913f540a0fa845b26abfdb8f29f50f8f9ac44",
+    "sha256":  "fc053f42d4048657583bd1e1ad89df88d4a1df26915f23a001cc33de6ff5ebe9",
     "versionName":  "1.49.43",
     "schema":  1,
     "versionCode":  102,
-    "sizeBytes":  5020894
+    "sizeBytes":  5023902
 }
