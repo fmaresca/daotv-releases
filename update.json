@@ -1,18 +1,18 @@
 {
     "schema":  1,
-    "versionCode":  98,
-    "versionName":  "1.49.39",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.39-vc98/DaoTV-v1.49.39-vc98.apk",
-    "sha256":  "2350fc597e91f387dce52cae3025d7a06fe5644ea2a298f4463690ea15c4a063",
-    "sizeBytes":  4995326,
+    "versionCode":  99,
+    "versionName":  "1.49.40",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.40-vc99/DaoTV-v1.49.40-vc99.apk",
+    "sha256":  "0eb568669adf54a2568e5a1dbd0b9472fad72585c3cb8de65f89817803427019",
+    "sizeBytes":  4995222,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-21",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Report Bugs menu — send issues to Frank via Telegram, voice or typed",
-                     "Preserves all existing Movie, Series, and Live TV favorites across upgrade",
-                     "Fixed Live TV EPG, Categories, and Live Search with dual-auth and empty-payload retry",
-                     "Fixed Series descriptions on TV and Phone and replaced IMDb rating star with IMDb prefix"
+                     "Check for Updates moved to top of Options \u0026 Settings on TV and Phone",
+                     "Cold-start update check runs on reopen after force-stop",
+                     "Report Bugs menu via Telegram (@fmaresca58) with stronger email/username redaction",
+                     "Includes EPG dual-auth, categories, live search, series descriptions, and favorites preservation fixes"
                  ]
 }
