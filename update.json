@@ -1,1 +1,18 @@
-{"schema": 1, "versionCode": 97, "versionName": "1.49.38", "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.38-vc97/DaoTV-v1.49.38-vc97.apk", "sha256": "fcf100e74aade744cde93e973d829f655d45f631f542538cf183b2ddb727f6c3", "sizeBytes": 4989954, "minSupportedVersionCode": 0, "mandatory": false, "publishedAt": "2026-12-21", "downloaderCode": "", "whatsNew": ["Fixed Live TV EPG, Categories, and Live Search loading with dual-auth retry", "Fixed TV Shows & Series descriptions on both TV and Phone (even with no seasons)", "Fixed spurious favorite stars on Movies, TV Shows, and Episodes (IMDb prefix + type-safe checks)", "Improved in-app update alerts with deferred playback-safe prompts and stricter redirect checks"]}
+{
+    "schema":  1,
+    "versionCode":  98,
+    "versionName":  "1.49.39",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.39-vc98/DaoTV-v1.49.39-vc98.apk",
+    "sha256":  "2350fc597e91f387dce52cae3025d7a06fe5644ea2a298f4463690ea15c4a063",
+    "sizeBytes":  4995326,
+    "minSupportedVersionCode":  0,
+    "mandatory":  false,
+    "publishedAt":  "2026-12-21",
+    "downloaderCode":  "",
+    "whatsNew":  [
+                     "Report Bugs menu — send issues to Frank via Telegram, voice or typed",
+                     "Preserves all existing Movie, Series, and Live TV favorites across upgrade",
+                     "Fixed Live TV EPG, Categories, and Live Search with dual-auth and empty-payload retry",
+                     "Fixed Series descriptions on TV and Phone and replaced IMDb rating star with IMDb prefix"
+                 ]
+}
