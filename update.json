@@ -2,18 +2,18 @@
     "mandatory":  false,
     "minSupportedVersionCode":  0,
     "downloaderCode":  "",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.42-vc101/DaoTV-v1.49.42-vc101.apk",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.43-vc102/DaoTV-v1.49.43-vc102.apk",
     "whatsNew":  [
-                     "Unified all Live TV / All Channels / TV Guide entries to open the categories screen",
-                     "Browse by Category now has live text search, voice search, and Navy/Gold 3-state highlighting",
-                     "EPG parser unifies schedules + schedule with Unix-second/ISO/XMLTV timestamp normalization and keeps last-good data on refresh failure",
-                     "Upgraded Report Bugs with direct in-app Telegram Bot API delivery, 5/hr rate limiting, 4096-char diagnostics-first trimming, and offline retry queue",
-                     "Removed duplicate star icon on TV nav rail Favorite Live TV entry"
+                     "Security: scrubbed path-embedded session tokens from getTags diagnostics URL labels",
+                     "Fixed Browse by Category cache source tracking so EPG/derived tags never overwrite or poison VOD category cache",
+                     "Phone Home now merges dated EPG (today + tomorrow) and keeps last-good channels \u0026 favorites on empty refresh",
+                     "Fixed LiveTvCategoriesActivity resume TTL so non-stale resumes update Favorites count in place without resetting focus/scroll",
+                     "Upgraded Report Bugs with exact 4096-char scrollable preview, mailto email fallback, queue dedupe/cap notice, reconnect auto-flush, and 5/hr flush rate limit"
                  ],
     "publishedAt":  "2026-12-21",
-    "sha256":  "bb2b9ecaccaf212a90421cd5058d94af0a6669c5136e8aa244d6c96e316aea35",
-    "versionName":  "1.49.42",
+    "sha256":  "6c1195ad5ac0ddc2702e98afe03913f540a0fa845b26abfdb8f29f50f8f9ac44",
+    "versionName":  "1.49.43",
     "schema":  1,
-    "versionCode":  101,
-    "sizeBytes":  5016730
+    "versionCode":  102,
+    "sizeBytes":  5020894
 }
