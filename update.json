@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.49.46",
-  "versionCode": 105,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.46-vc105/DaoTV-v1.49.46-vc105.apk",
-  "sha256": "220214f55a0e6d7a2cb00f27fcdef8b2fcd81213e56184195db6a174aaeb510f",
-  "sizeBytes": 5036066,
+  "versionName": "1.49.47",
+  "versionCode": 106,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.47-vc106/DaoTV-v1.49.47-vc106.apk",
+  "sha256": "25f9e22f4a44c36124c3a15cda513be72aa69bdc2714b65b1ddbd0ea95c6849a",
+  "sizeBytes": 5039446,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Fixed side-menu browse dispatch with belt-and-braces routing and zero silent dead clicks",
-    "Added strict EPG body classification (rejects HTTP 200 error objects, HTML, and empty wrappers) and poison guard",
-    "Fixed naive EPG timestamps to use device timezone instead of UTC and widened date window to yesterday/today/tomorrow",
-    "Enriched Home Favorite Live TV rows and Favorites guide with cached EPG programmes",
-    "Added true in-flight Deferred coalescing, instant SWR paint in Live TV Categories, async snapshot saving, and 16MB TV Glide cache cap",
-    "Wired redacted EPG diagnostics summary (source, age, match counts, TZ delta) into Backend Diagnostics and Report Bugs"
+    "Enabled automatic background update checks on both cold start and warm resume (5-min throttle, 24h Later snooze preserved)",
+    "Fixed R8-safe UpdateManifest serialization so deferred update prompts never drop silently",
+    "Fixed instant favorite star propagation across screens with re-entrancy-guarded listeners and 7-day removal tombstone tracking",
+    "Added unified StationInfoResolver (Now, Next, and expanded descriptions) and removed bypass EPG fetches from Player Info and Favorites",
+    "Added zap-generation guard in PlaybackActivity so stale async EPG results never overwrite the current channel banner"
   ]
 }
