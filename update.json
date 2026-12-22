@@ -1,19 +1,18 @@
 {
   "schema": 1,
-  "versionName": "1.49.48",
-  "versionCode": 107,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.48-vc107/DaoTV-v1.49.48-vc107.apk",
-  "sha256": "6ad88eee13097bb4fd3302c8267365835581f96cd38d9a133d9aa8aaca434a3e",
-  "sizeBytes": 5041534,
+  "versionName": "1.49.49",
+  "versionCode": 108,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.49-vc108/DaoTV-v1.49.49-vc108.apk",
+  "sha256": "99fdcc37d84c36107745c70661ae6d339623d84a9b84628d63e34c64c6f91956",
+  "sizeBytes": 5043510,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Persisted 7-day favorite removal tombstones in dedicated storage to prevent stale server flags from resurrecting removed favorites across restarts",
-    "Replaced dropping favorite listener guard with coalesced pending-notify draining and added batch edit support",
-    "Sorted upcoming programmes, added ThreadLocal date formatting, and surfaced programme descriptions in StationInfoResolver",
-    "Hardened AppUpdateChecker: single-dialog guard, post-fetch throttle stamping, and removed redundant onCreate auto-check",
-    "Removed unwired DaoGlideModule source file"
+    "Fixed Logout to preserve saved username/password while requiring manual Sign In (1-tap/OK relogin)",
+    "Hardened Login Remember-Me: opt-in default false on fresh installs, origin-bound password checks, no password trimming, autofill/IME hints, redacted toString(), and Clear Saved Login button",
+    "Fixed Favorites tombstone initialization race so persisted tombstones load before any post-restart mutation",
+    "Restricted EPG yesterday fetch to early-morning rollover (00:00-03:59) to keep steady-state loads leaner"
   ]
 }
