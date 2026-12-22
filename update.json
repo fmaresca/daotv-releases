@@ -1,19 +1,20 @@
 {
   "schema": 1,
-  "versionName": "1.49.50",
-  "versionCode": 109,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.50-vc109/DaoTV-v1.49.50-vc109.apk",
-  "sha256": "381e52d5262b076af709301ae7939dbfd4ee89a731857bb20789af4f41e01760",
-  "sizeBytes": 5044570,
+  "versionName": "1.49.51",
+  "versionCode": 110,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.51-vc110/DaoTV-v1.49.51-vc110.apk",
+  "sha256": "318af84cbf61ea89134576a5ebfa076b29e9e1a7e5ea2e08bc6971798724eafe",
+  "sizeBytes": 5038458,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Wired unified StationInfoResolver across TV Home cards, TV Guide preview and rows, Favorites EPG panel and filter, Phone Guide rows, TV Search, and Player banner/Record Live",
-    "Consistent gap rule: shows Next programme in gold instead of Guide unavailable whenever upcoming info exists",
-    "Removed raw programs.firstOrNull() fallback in Favorites EPG panel and added ThreadLocal date formatting",
-    "Added Clear Saved Login menu item to TV and Phone Options & Settings (leaves active session untouched until logout)",
-    "Removed unused AuthRepository helpers (clearRequireManualLogin, currentServerOrigin)"
+    "Unified all TV Guide, Browse by Category, Options, GUIDE key, and Phone Guide entry points behind LiveGuideNavigator",
+    "Wired StationInfoResolver (gold Next on gap) into Favorites Live rows, Phone Home Live cards, Phone Live Search, and Player Info",
+    "Cold-cache and empty-Now EPG loads after 04:00 now also fetch yesterday to prevent blank Now",
+    "Backfilled saved login origin for legacy remembered users without losing saved passwords",
+    "Added live Favorites star listeners and onResume rebinds across Favorites, Search, Categories, Details, and Player",
+    "Removed verified 0-caller dead code (-6,112 B vs vc109) and added debug-only StrictMode/LeakCanary"
   ]
 }
