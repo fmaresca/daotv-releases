@@ -1,18 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.50.1",
-  "versionCode": 112,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.50.1-vc112/DaoTV-v1.50.1-vc112.apk",
-  "sha256": "dfc5a5ca1c59e3640fbd9cdf3420771b24ff81dff742d33e3705af472e25f6c8",
-  "sizeBytes": 5333209,
+  "versionName": "1.50.2",
+  "versionCode": 113,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.50.2-vc113/DaoTV-v1.50.2-vc113.apk",
+  "sha256": "d1ceed0a4f766382575cf41be9f1bc7e03ae2d5ceb859107cb0528f583049585",
+  "sizeBytes": 5335213,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Added ChannelIdentityMapper with Thai Unicode NFC normalization, persistent manual/never-match overrides, and no-guess threshold",
-    "Added weekly offline-cached iptv-org TH/US metadata fallback logos (zero playlists; provider logo always wins)",
-    "Added no-key async TVMaze series overview gap-fill with 24h cache, 3s timeout, and HTTP 429 backoff",
-    "Added iptv-org (Unlicense/CC0) and TVMaze (CC BY-SA) attribution notices and mapping diagnostics"
+    "Added encrypted ByokKeyStore (NO baked TMDB key; masked UI and flag-only diagnostics)",
+    "Integrated optional TMDB BYOK key field into the encrypted API Keys dialog",
+    "Added optional TMDB gap-fill (th-TH/en-US, <= 6-month cache TTL, HTTP 429 backoff)",
+    "Added clean-room subtitle candidate scorer (title/year/SxxExx/release and th -> en preference)",
+    "Added TMDB and OpenSubtitles/SubDL attribution notices in TV and Phone Diagnostics"
   ]
 }
