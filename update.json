@@ -1,19 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.49.47",
-  "versionCode": 106,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.47-vc106/DaoTV-v1.49.47-vc106.apk",
-  "sha256": "25f9e22f4a44c36124c3a15cda513be72aa69bdc2714b65b1ddbd0ea95c6849a",
-  "sizeBytes": 5039446,
+  "versionName": "1.49.48",
+  "versionCode": 107,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.48-vc107/DaoTV-v1.49.48-vc107.apk",
+  "sha256": "6ad88eee13097bb4fd3302c8267365835581f96cd38d9a133d9aa8aaca434a3e",
+  "sizeBytes": 5041534,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Enabled automatic background update checks on both cold start and warm resume (5-min throttle, 24h Later snooze preserved)",
-    "Fixed R8-safe UpdateManifest serialization so deferred update prompts never drop silently",
-    "Fixed instant favorite star propagation across screens with re-entrancy-guarded listeners and 7-day removal tombstone tracking",
-    "Added unified StationInfoResolver (Now, Next, and expanded descriptions) and removed bypass EPG fetches from Player Info and Favorites",
-    "Added zap-generation guard in PlaybackActivity so stale async EPG results never overwrite the current channel banner"
+    "Persisted 7-day favorite removal tombstones in dedicated storage to prevent stale server flags from resurrecting removed favorites across restarts",
+    "Replaced dropping favorite listener guard with coalesced pending-notify draining and added batch edit support",
+    "Sorted upcoming programmes, added ThreadLocal date formatting, and surfaced programme descriptions in StationInfoResolver",
+    "Hardened AppUpdateChecker: single-dialog guard, post-fetch throttle stamping, and removed redundant onCreate auto-check",
+    "Removed unwired DaoGlideModule source file"
   ]
 }
