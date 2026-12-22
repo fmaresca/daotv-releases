@@ -1,19 +1,18 @@
 {
   "schema": 1,
-  "versionName": "1.50.0",
-  "versionCode": 111,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.50.0-vc111/DaoTV-v1.50.0-vc111.apk",
-  "sha256": "d56044078704c4abea320fdf5622fc829af951731b7ac7f9f8085c8305634264",
-  "sizeBytes": 5323869,
+  "versionName": "1.50.1",
+  "versionCode": 112,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.50.1-vc112/DaoTV-v1.50.1-vc112.apk",
+  "sha256": "dfc5a5ca1c59e3640fbd9cdf3420771b24ff81dff742d33e3705af472e25f6c8",
+  "sizeBytes": 5333209,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Upgraded Media3 to 1.9.5 with OkHttpDataSource, MediaSession controls, decoder fallback, and system caption style",
-    "Upgraded Glide to 5.0.7 with registered DaoGlideModule (16 MB/50 MB TV, 32 MB/100 MB Phone) over shared HTTP/2 pool",
-    "Added 30 MB metadata-only OkHttp cache and optional Cloudflare 1.1.1.1 DNS-over-HTTPS toggle (default OFF)",
-    "Added optional Hardware Video Tunneling toggle in Labs (default OFF)",
-    "Added local-only scrubbed crash capture, differentiated voice search errors, and ETag/304 update checks"
+    "Added ChannelIdentityMapper with Thai Unicode NFC normalization, persistent manual/never-match overrides, and no-guess threshold",
+    "Added weekly offline-cached iptv-org TH/US metadata fallback logos (zero playlists; provider logo always wins)",
+    "Added no-key async TVMaze series overview gap-fill with 24h cache, 3s timeout, and HTTP 429 backoff",
+    "Added iptv-org (Unlicense/CC0) and TVMaze (CC BY-SA) attribution notices and mapping diagnostics"
   ]
 }
