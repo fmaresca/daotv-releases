@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.49.51",
-  "versionCode": 110,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.51-vc110/DaoTV-v1.49.51-vc110.apk",
-  "sha256": "318af84cbf61ea89134576a5ebfa076b29e9e1a7e5ea2e08bc6971798724eafe",
-  "sizeBytes": 5038458,
+  "versionName": "1.50.0",
+  "versionCode": 111,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.50.0-vc111/DaoTV-v1.50.0-vc111.apk",
+  "sha256": "d56044078704c4abea320fdf5622fc829af951731b7ac7f9f8085c8305634264",
+  "sizeBytes": 5323869,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Unified all TV Guide, Browse by Category, Options, GUIDE key, and Phone Guide entry points behind LiveGuideNavigator",
-    "Wired StationInfoResolver (gold Next on gap) into Favorites Live rows, Phone Home Live cards, Phone Live Search, and Player Info",
-    "Cold-cache and empty-Now EPG loads after 04:00 now also fetch yesterday to prevent blank Now",
-    "Backfilled saved login origin for legacy remembered users without losing saved passwords",
-    "Added live Favorites star listeners and onResume rebinds across Favorites, Search, Categories, Details, and Player",
-    "Removed verified 0-caller dead code (-6,112 B vs vc109) and added debug-only StrictMode/LeakCanary"
+    "Upgraded Media3 to 1.9.5 with OkHttpDataSource, MediaSession controls, decoder fallback, and system caption style",
+    "Upgraded Glide to 5.0.7 with registered DaoGlideModule (16 MB/50 MB TV, 32 MB/100 MB Phone) over shared HTTP/2 pool",
+    "Added 30 MB metadata-only OkHttp cache and optional Cloudflare 1.1.1.1 DNS-over-HTTPS toggle (default OFF)",
+    "Added optional Hardware Video Tunneling toggle in Labs (default OFF)",
+    "Added local-only scrubbed crash capture, differentiated voice search errors, and ETag/304 update checks"
   ]
 }
