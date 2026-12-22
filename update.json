@@ -1,20 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.49.44",
-  "versionCode": 103,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.44-vc103/DaoTV-v1.49.44-vc103.apk",
-  "sha256": "bc357db03646d121c9d84b5a0b5ca6f6f9ce010e771738f36abc9d3b6b03282c",
-  "sizeBytes": 5027034,
+  "versionName": "1.49.45",
+  "versionCode": 104,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.45-vc104/DaoTV-v1.49.45-vc104.apk",
+  "sha256": "bec59de9254c575a500a62c799ca7a785d26904bcd1043768c112debb0e95089",
+  "sizeBytes": 5030306,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Unified TV gold focus drawables (#FFD54F ring) across dialogs, Browse by Category, and Exit confirmation",
-    "Centralized DialogManager with Theme.DaoTV.Dialog, lifecycle guards, and Cancel default focus on Exit/destructive prompts",
-    "Added TV 10-foot typography floor dimens (values-television/dimens.xml) while keeping Phone layouts compact",
-    "Removed dead SearchActivity class and manifest entry (7 exported components unchanged)",
-    "Added Mutex-guarded single-flight 401 re-auth helper in MediaApiClient",
-    "Cleaned remaining leading stars from all Favorite Live TV headers on TV and Phone"
+    "Wired single-flight Mutex 401/403 re-auth into PlaybackActivity and MediaApiClient",
+    "Eliminated static EditText memory leak in BugReportHelper using WeakReference cleared on dismiss",
+    "Added persisted 24-hour Later snooze for non-mandatory updates while keeping manual Check for Updates always immediate",
+    "Lazy-initialized OkHttpClient to lighten startup on the main thread",
+    "Added EPG diagnostics source/age summary and applied 10-foot TV button typography floor in DialogManager"
   ]
 }
