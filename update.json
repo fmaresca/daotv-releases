@@ -1,18 +1,19 @@
 {
   "schema": 1,
-  "versionName": "1.49.49",
-  "versionCode": 108,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.49-vc108/DaoTV-v1.49.49-vc108.apk",
-  "sha256": "99fdcc37d84c36107745c70661ae6d339623d84a9b84628d63e34c64c6f91956",
-  "sizeBytes": 5043510,
+  "versionName": "1.49.50",
+  "versionCode": 109,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.50-vc109/DaoTV-v1.49.50-vc109.apk",
+  "sha256": "381e52d5262b076af709301ae7939dbfd4ee89a731857bb20789af4f41e01760",
+  "sizeBytes": 5044570,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Fixed Logout to preserve saved username/password while requiring manual Sign In (1-tap/OK relogin)",
-    "Hardened Login Remember-Me: opt-in default false on fresh installs, origin-bound password checks, no password trimming, autofill/IME hints, redacted toString(), and Clear Saved Login button",
-    "Fixed Favorites tombstone initialization race so persisted tombstones load before any post-restart mutation",
-    "Restricted EPG yesterday fetch to early-morning rollover (00:00-03:59) to keep steady-state loads leaner"
+    "Wired unified StationInfoResolver across TV Home cards, TV Guide preview and rows, Favorites EPG panel and filter, Phone Guide rows, TV Search, and Player banner/Record Live",
+    "Consistent gap rule: shows Next programme in gold instead of Guide unavailable whenever upcoming info exists",
+    "Removed raw programs.firstOrNull() fallback in Favorites EPG panel and added ThreadLocal date formatting",
+    "Added Clear Saved Login menu item to TV and Phone Options & Settings (leaves active session untouched until logout)",
+    "Removed unused AuthRepository helpers (clearRequireManualLogin, currentServerOrigin)"
   ]
 }
