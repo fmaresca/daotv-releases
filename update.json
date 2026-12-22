@@ -1,21 +1,20 @@
 {
   "schema": 1,
-  "versionName": "1.49.43",
-  "versionCode": 102,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.43-vc102/DaoTV-v1.49.43-vc102.apk",
-  "sha256": "fc053f42d4048657583bd1e1ad89df88d4a1df26915f23a001cc33de6ff5ebe9",
-  "sizeBytes": 5023902,
+  "versionName": "1.49.44",
+  "versionCode": 103,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.49.44-vc103/DaoTV-v1.49.44-vc103.apk",
+  "sha256": "bc357db03646d121c9d84b5a0b5ca6f6f9ce010e771738f36abc9d3b6b03282c",
+  "sizeBytes": 5027034,
   "minSupportedVersionCode": 0,
   "mandatory": false,
-  "publishedAt": "2026-12-21",
+  "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Security: scrubbed path-embedded session tokens from getTags diagnostics URL labels",
-    "EPG network coalescing, disk snapshot caching, and session auth-mode memoization for faster guide loads",
-    "Fixed Browse by Category cache source tracking so EPG/derived tags never overwrite or poison VOD category cache",
-    "Phone Home now merges dated EPG (today + tomorrow) and keeps last-good channels & favorites on empty refresh",
-    "Fixed LiveTvCategoriesActivity resume TTL so non-stale resumes update Favorites count in place without resetting focus/scroll",
-    "Added gold TV dialog list focus highlight and a clean Menu Exit confirmation option on TV and Phone",
-    "Upgraded Report Bugs with exact 4096-char scrollable preview, mailto email fallback, queue dedupe/cap notice, reconnect auto-flush, and 5/hr flush rate limit"
+    "Unified TV gold focus drawables (#FFD54F ring) across dialogs, Browse by Category, and Exit confirmation",
+    "Centralized DialogManager with Theme.DaoTV.Dialog, lifecycle guards, and Cancel default focus on Exit/destructive prompts",
+    "Added TV 10-foot typography floor dimens (values-television/dimens.xml) while keeping Phone layouts compact",
+    "Removed dead SearchActivity class and manifest entry (7 exported components unchanged)",
+    "Added Mutex-guarded single-flight 401 re-auth helper in MediaApiClient",
+    "Cleaned remaining leading stars from all Favorite Live TV headers on TV and Phone"
   ]
 }
