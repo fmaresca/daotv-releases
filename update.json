@@ -1,18 +1,20 @@
 {
   "schema": 1,
-  "versionName": "1.51.0",
-  "versionCode": 114,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.51.0-vc114/DaoTV-v1.51.0-vc114.apk",
-  "sha256": "730546d07b6a96982ddc6328d1b08bed3d8148c4840576d476aad172bb18175b",
-  "sizeBytes": 68116197,
+  "versionName": "1.51.1",
+  "versionCode": 115,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.51.1-vc115/DaoTV-v1.51.1-vc115.apk",
+  "sha256": "14411ae6668d31e33114d4bf387805a3a9a0093f31b77fed1e814330b3331f9c",
+  "sizeBytes": 5311987,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Upgraded AGP 8.13.2, Kotlin 2.4.20, KSP 2.3.16, compileSdk 37, Media3 1.11.2, and Glide 5.0.10",
-    "Added opt-in ML Kit offline EN<->TH subtitle translation toggle in Labs (default OFF, on-demand model download)",
-    "Wired SubtitleScorer into live subtitle search ranking (th->en, title, SxxExx)",
-    "Added TV Details async TVMaze + TMDB BYOK gap-fill parity"
+    "Removed ML Kit bloat (-62.8 MB vs vc114; slim 5.31 MB APK with 0 native .so files and hard size-budget gate)",
+    "Fixed TMDB BYOK disk-cache leak (cache(null) + v4 Bearer token support)",
+    "Eliminated main-thread disk I/O with streaming TH/US iptv-org parsing, memoized lookup, and async identity writes",
+    "Added provider-first poster gap-fill on Phone and TV Details screens",
+    "Added 30-min EPG tags cache (<= 3 steady-state HTTP calls) and same-load yesterday fallback",
+    "Added consented crash-report prompt, cache caps, persisted HTTP 429 backoff, and updater signer-cert verification"
   ]
 }
