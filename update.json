@@ -1,20 +1,20 @@
 {
-  "schema": 1,
-  "versionName": "1.51.1",
-  "versionCode": 115,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.51.1-vc115/DaoTV-v1.51.1-vc115.apk",
-  "sha256": "14411ae6668d31e33114d4bf387805a3a9a0093f31b77fed1e814330b3331f9c",
-  "sizeBytes": 5311987,
-  "minSupportedVersionCode": 0,
-  "mandatory": false,
-  "publishedAt": "2026-12-22",
-  "downloaderCode": "",
-  "whatsNew": [
-    "Removed ML Kit bloat (-62.8 MB vs vc114; slim 5.31 MB APK with 0 native .so files and hard size-budget gate)",
-    "Fixed TMDB BYOK disk-cache leak (cache(null) + v4 Bearer token support)",
-    "Eliminated main-thread disk I/O with streaming TH/US iptv-org parsing, memoized lookup, and async identity writes",
-    "Added provider-first poster gap-fill on Phone and TV Details screens",
-    "Added 30-min EPG tags cache (<= 3 steady-state HTTP calls) and same-load yesterday fallback",
-    "Added consented crash-report prompt, cache caps, persisted HTTP 429 backoff, and updater signer-cert verification"
-  ]
+    "schema":  1,
+    "versionCode":  117,
+    "versionName":  "1.52.0",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.0-vc117/DaoTV-v1.52.0-vc117.apk",
+    "sha256":  "430ed0416ab1caf090257bb6023c7f3f29d7b00750ce7da4aa36f611fc26e1ca",
+    "sizeBytes":  4660643,
+    "minSupportedVersionCode":  0,
+    "mandatory":  false,
+    "publishedAt":  "2026-12-23",
+    "downloaderCode":  "",
+    "whatsNew":  [
+                     "Slim 4.66 MB universal APK: re-encoded phone logo and banner WebP assets, reclaiming 651 KB vs v1.51.1 with zero native libraries.",
+                     "Rewired TV Guide item under both Live TV - Trending and My Popular Channels (TV \u0026 Phone) to open the full Live TV Categories \u0026 EPG Guide with Voice and keyboard search (partial station, city, and state queries).",
+                     "EPG auto-fetch \u0026 fast propagation on launch: instant snapshot preload, cached flat channel list, 30-min disk-cached tags, and auto-refresh whenever missing or stale.",
+                     "Added Fix Channel Match / Logo long-press dialog (TH/US tiebreak, Never Auto-Match, Reset/Clear) on TV Guide, Phone Guide, and Favorites, plus truncated EPG descriptions and gold Next styling.",
+                     "Added DiffUtil updates, ThreadLocal formatters, atomic tombstone quarantine, Clear Saved Login flag reset, crash report retention cap, OpenSubtitles attribution with 429 quota messaging, and third-party metadata opt-out toggle.",
+                     "Live TV \u0026 playback enhancements: 2-channel previous-channel recall, separate Live/VOD ABR quality caps, bounded backup-feed failover, playback error taxonomy with 1x retry, counts-only HUD badge, opt-in CMCD Labs toggle (default OFF), Up Next policy, shared SxxExx identity, TMDB BYOK credits/videos request builder, local search index, offline local recommendations, TalkBack labels, system caption style helper, descriptive audio preference, and VOD speed (0.75x-2.0x; Live locked at 1.0x)."
+                 ]
 }
