@@ -1,19 +1,18 @@
 {
   "schema": 1,
-  "versionName": "1.50.2",
-  "versionCode": 113,
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.50.2-vc113/DaoTV-v1.50.2-vc113.apk",
-  "sha256": "d1ceed0a4f766382575cf41be9f1bc7e03ae2d5ceb859107cb0528f583049585",
-  "sizeBytes": 5335213,
+  "versionName": "1.51.0",
+  "versionCode": 114,
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.51.0-vc114/DaoTV-v1.51.0-vc114.apk",
+  "sha256": "730546d07b6a96982ddc6328d1b08bed3d8148c4840576d476aad172bb18175b",
+  "sizeBytes": 68116197,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-22",
   "downloaderCode": "",
   "whatsNew": [
-    "Added encrypted ByokKeyStore (NO baked TMDB key; masked UI and flag-only diagnostics)",
-    "Integrated optional TMDB BYOK key field into the encrypted API Keys dialog",
-    "Added optional TMDB gap-fill (th-TH/en-US, <= 6-month cache TTL, HTTP 429 backoff)",
-    "Added clean-room subtitle candidate scorer (title/year/SxxExx/release and th -> en preference)",
-    "Added TMDB and OpenSubtitles/SubDL attribution notices in TV and Phone Diagnostics"
+    "Upgraded AGP 8.13.2, Kotlin 2.4.20, KSP 2.3.16, compileSdk 37, Media3 1.11.2, and Glide 5.0.10",
+    "Added opt-in ML Kit offline EN<->TH subtitle translation toggle in Labs (default OFF, on-demand model download)",
+    "Wired SubtitleScorer into live subtitle search ranking (th->en, title, SxxExx)",
+    "Added TV Details async TVMaze + TMDB BYOK gap-fill parity"
   ]
 }
