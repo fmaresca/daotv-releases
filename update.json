@@ -1,20 +1,19 @@
 {
     "schema":  1,
-    "versionCode":  117,
-    "versionName":  "1.52.0",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.0-vc117/DaoTV-v1.52.0-vc117.apk",
-    "sha256":  "430ed0416ab1caf090257bb6023c7f3f29d7b00750ce7da4aa36f611fc26e1ca",
-    "sizeBytes":  4660643,
+    "versionCode":  118,
+    "versionName":  "1.52.1",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.1-vc118/DaoTV-v1.52.1-vc118.apk",
+    "sha256":  "4e1211ce16142587816a3798b302fda6eeac3e7afc111bd62c7370a3e2e385aa",
+    "sizeBytes":  4662399,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
-    "publishedAt":  "2026-12-23",
+    "publishedAt":  "2026-12-24",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Slim 4.66 MB universal APK: re-encoded phone logo and banner WebP assets, reclaiming 651 KB vs v1.51.1 with zero native libraries.",
-                     "Rewired TV Guide item under both Live TV - Trending and My Popular Channels (TV \u0026 Phone) to open the full Live TV Categories \u0026 EPG Guide with Voice and keyboard search (partial station, city, and state queries).",
-                     "EPG auto-fetch \u0026 fast propagation on launch: instant snapshot preload, cached flat channel list, 30-min disk-cached tags, and auto-refresh whenever missing or stale.",
-                     "Added Fix Channel Match / Logo long-press dialog (TH/US tiebreak, Never Auto-Match, Reset/Clear) on TV Guide, Phone Guide, and Favorites, plus truncated EPG descriptions and gold Next styling.",
-                     "Added DiffUtil updates, ThreadLocal formatters, atomic tombstone quarantine, Clear Saved Login flag reset, crash report retention cap, OpenSubtitles attribution with 429 quota messaging, and third-party metadata opt-out toggle.",
-                     "Live TV \u0026 playback enhancements: 2-channel previous-channel recall, separate Live/VOD ABR quality caps, bounded backup-feed failover, playback error taxonomy with 1x retry, counts-only HUD badge, opt-in CMCD Labs toggle (default OFF), Up Next policy, shared SxxExx identity, TMDB BYOK credits/videos request builder, local search index, offline local recommendations, TalkBack labels, system caption style helper, descriptive audio preference, and VOD speed (0.75x-2.0x; Live locked at 1.0x)."
+                     "Fixed the S1E1 episode-loop bug across TV and Phone Continue Watching by extracting a shared SeriesPlaybackSequencer.putEpisodeExtras helper and self-healing pre-existing poisoned 1/1 entries on resume.",
+                     "Unified canonical episode media IDs, sorted seasons and episodes ascending on TV and Phone Details, defaulted Phone Details to the saved/CW/Season 1 index instead of the last season, and unified Play / Resume / Play Next button labels.",
+                     "Fixed STATE_ENDED series detection and duplicate triggers, stopped cleanly after the true series finale, advanced Continue Watching and Watch Next to the next episode with per-series deduplication, and replaced the unknown-episode finale jump with resolveTargetEpisodeForSeries.",
+                     "Added zap generation guards on async stream resolution (main and multiview pane 2), ABR-aware link ordering, pane-2 ABR cap, header and Favorite star identity preservation across recall and multiview switches, and fixed not-found zap index handling.",
+                     "Removed unreachable dead code from v1.52.0 (UnifiedSearchIndex, LocalRecommendationEngine, and unused TMDB details builder/fields). Slim 4.66 MB universal APK with 0 native libraries and single DEX."
                  ]
 }
