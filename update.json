@@ -3,17 +3,19 @@
     "versionCode":  118,
     "versionName":  "1.52.1",
     "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.1-vc118/DaoTV-v1.52.1-vc118.apk",
-    "sha256":  "4e1211ce16142587816a3798b302fda6eeac3e7afc111bd62c7370a3e2e385aa",
-    "sizeBytes":  4662399,
+    "sha256":  "6ae9dd144482c0d6803674d75fd9c5e76e3c4976c8eec93886b713e5d341fac3",
+    "sizeBytes":  4666027,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-24",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Fixed the S1E1 episode-loop bug across TV and Phone Continue Watching by extracting a shared SeriesPlaybackSequencer.putEpisodeExtras helper and self-healing pre-existing poisoned 1/1 entries on resume.",
-                     "Unified canonical episode media IDs, sorted seasons and episodes ascending on TV and Phone Details, defaulted Phone Details to the saved/CW/Season 1 index instead of the last season, and unified Play / Resume / Play Next button labels.",
+                     "Fire OS 6+ required (API 24 / minSdk 24; Fire OS 5 / API 22 is unsupported). Slim 4.67 MB universal APK with 0 native libraries and single DEX.",
+                     "Fixed the S1E1 episode-loop bug across TV and Phone Continue Watching via shared SeriesPlaybackSequencer.putEpisodeExtras helper and self-healing of pre-existing poisoned 1/1 entries on resume.",
+                     "Unified canonical episode media IDs, sorted seasons and episodes ascending on TV and Phone Details, defaulted Phone Details to the saved/CW/Season 1 index, and unified Play / Resume / Play Next labels.",
                      "Fixed STATE_ENDED series detection and duplicate triggers, stopped cleanly after the true series finale, advanced Continue Watching and Watch Next to the next episode with per-series deduplication, and replaced the unknown-episode finale jump with resolveTargetEpisodeForSeries.",
-                     "Added zap generation guards on async stream resolution (main and multiview pane 2), ABR-aware link ordering, pane-2 ABR cap, header and Favorite star identity preservation across recall and multiview switches, and fixed not-found zap index handling.",
-                     "Removed unreachable dead code from v1.52.0 (UnifiedSearchIndex, LocalRecommendationEngine, and unused TMDB details builder/fields). Slim 4.66 MB universal APK with 0 native libraries and single DEX."
+                     "Added zap generation guards on async stream resolution (main and multiview pane 2), ABR-aware link ordering (UHD -\u003e HD -\u003e SD -\u003e url), pane-2 ABR cap, header and Favorite star identity preservation across recall and multiview switches, and fixed not-found zap index handling.",
+                     "Added DeviceTier / DeviceCapabilities probes (T0/T1/T2/T3) with tier-aware Glide caches (T2 ONN 4K Pro and T3 Phone unchanged), T0 Multiview disable and T1 pane-2 720p cap, named codec/HDR/DTS/TLS/cleartext/DRM playback error tracking, and discrete Fire TV Lite remote keys.",
+                     "Removed unreachable dead code from v1.52.0 (UnifiedSearchIndex, LocalRecommendationEngine, and unused TMDB details builder/fields)."
                  ]
 }
