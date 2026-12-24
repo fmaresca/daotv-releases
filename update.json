@@ -1,22 +1,22 @@
 {
     "schema":  1,
-    "versionCode":  119,
-    "versionName":  "1.52.2",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.2-vc119/DaoTV-v1.52.2-vc119.apk",
-    "sha256":  "2ce73d0d168e6591c386be2151a98275ade7c08f0c6fa647ff6cd7b2f9910d03",
-    "sizeBytes":  4670151,
+    "versionCode":  120,
+    "versionName":  "1.52.3",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.3-vc120/DaoTV-v1.52.3-vc120.apk",
+    "sha256":  "729da11d1f8869e83ae48cdb5c4ac06c6d4bc19c10c77a6a2ff18c48d42c99bb",
+    "sizeBytes":  4672247,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-24",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Fixed Live TV zap double-increment race by decoupling epgBannerGeneration from epgZapGeneration so every channel zap resolves and starts playback reliably.",
-                     "Reset the STATE_ENDED duplicate-trigger guard across new intents, playback starts, and next-episode transitions.",
-                     "Applied ABR quality cap to direct-URL Multiview Pane 2 streams inside initPlayer2() and cleaned up stream-resolve jobs, mediaId, and custom headers on new intent, swap panes, and exit multiview.",
-                     "Fixed monotonic Glide RAM/disk caches (T0 16/32 MB, T1 24/48 MB, T2 32/64 MB, T3 48/100 MB), tightened DeviceTier classification (memClass \u003e= 192 -\u003e T2, totalRam \u003c= 1200 MB -\u003e T0), and added Device Tier Override in TV/Phone Diagnostics with detected/override badge.",
-                     "Enabled S0/E0 Specials end-to-end, guarded tapped episode resume against stale legacy positions with on-hit key migration, and added WatchNext episode extras and canonical deduplication.",
-                     "Preserved imported channel headers, mediaId, recall metadata, and favorite star badge on live zap; persisted VOD playback speed selection.",
-                     "Surfaced named playback error classifications (DTS, HEVC 10-bit, VP9, AV1, Dolby Vision, TLS, Cleartext HTTP, HDR, DRM) in logs, Diagnostics, and the error dialog.",
-                     "Added Android TV startup IptvOrgMetadataEnricher parity, moved fuzzy channel matching off the UI thread, and added Keystore delete-and-retry recovery in SubtitleApiKeyStore and ByokKeyStore."
+                     "Applied per-stream scoped HTTP headers (User-Agent, Referer) across Live TV zap, recall, Multiview Pane 2, swap/exit, and alternate-source failover.",
+                     "Cancelled in-flight provider stream-resolve jobs and bumped zapGeneration before direct-URL and imported live channel zaps to prevent late-resolve hijacking.",
+                     "Cleared stale recall state (previousLiveChannel) on onNewIntent().",
+                     "Completed S0/E0 Specials support in deep link parsing and up-next position saving, and switched legacy Continue Watching migration to move-not-copy so stale legacy keys cannot resurrect.",
+                     "Fixed all 42 UTF-8 mojibake UI strings across TV and Phone screens and stripped 4 UTF-8 BOM headers (zero mojibake remaining in source or DEX).",
+                     "Evaluated totalRamMb \u003c= 1200 MB as T0 for all TV devices regardless of isLowRam, cleared Glide memory cache on tier override, and added raw hardware inputs (isLowRam, memClass, totalRam, widthPx) to Diagnostics.",
+                     "Hardened SubtitleApiKeyStore and ByokKeyStore with read/write try/catch and AndroidKeyStore master key alias reset on GeneralSecurityException.",
+                     "Added a StatFs free-space precheck before update downloads (requires at least max(2x APK size, 25 MB))."
                  ]
 }
