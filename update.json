@@ -1,21 +1,22 @@
 {
     "schema":  1,
-    "versionCode":  118,
-    "versionName":  "1.52.1",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.1-vc118/DaoTV-v1.52.1-vc118.apk",
-    "sha256":  "6ae9dd144482c0d6803674d75fd9c5e76e3c4976c8eec93886b713e5d341fac3",
-    "sizeBytes":  4666027,
+    "versionCode":  119,
+    "versionName":  "1.52.2",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.2-vc119/DaoTV-v1.52.2-vc119.apk",
+    "sha256":  "2ce73d0d168e6591c386be2151a98275ade7c08f0c6fa647ff6cd7b2f9910d03",
+    "sizeBytes":  4670151,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-24",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Fire OS 6+ required (API 24 / minSdk 24; Fire OS 5 / API 22 is unsupported). Slim 4.67 MB universal APK with 0 native libraries and single DEX.",
-                     "Fixed the S1E1 episode-loop bug across TV and Phone Continue Watching via shared SeriesPlaybackSequencer.putEpisodeExtras helper and self-healing of pre-existing poisoned 1/1 entries on resume.",
-                     "Unified canonical episode media IDs, sorted seasons and episodes ascending on TV and Phone Details, defaulted Phone Details to the saved/CW/Season 1 index, and unified Play / Resume / Play Next labels.",
-                     "Fixed STATE_ENDED series detection and duplicate triggers, stopped cleanly after the true series finale, advanced Continue Watching and Watch Next to the next episode with per-series deduplication, and replaced the unknown-episode finale jump with resolveTargetEpisodeForSeries.",
-                     "Added zap generation guards on async stream resolution (main and multiview pane 2), ABR-aware link ordering (UHD -\u003e HD -\u003e SD -\u003e url), pane-2 ABR cap, header and Favorite star identity preservation across recall and multiview switches, and fixed not-found zap index handling.",
-                     "Added DeviceTier / DeviceCapabilities probes (T0/T1/T2/T3) with tier-aware Glide caches (T2 ONN 4K Pro and T3 Phone unchanged), T0 Multiview disable and T1 pane-2 720p cap, named codec/HDR/DTS/TLS/cleartext/DRM playback error tracking, and discrete Fire TV Lite remote keys.",
-                     "Removed unreachable dead code from v1.52.0 (UnifiedSearchIndex, LocalRecommendationEngine, and unused TMDB details builder/fields)."
+                     "Fixed Live TV zap double-increment race by decoupling epgBannerGeneration from epgZapGeneration so every channel zap resolves and starts playback reliably.",
+                     "Reset the STATE_ENDED duplicate-trigger guard across new intents, playback starts, and next-episode transitions.",
+                     "Applied ABR quality cap to direct-URL Multiview Pane 2 streams inside initPlayer2() and cleaned up stream-resolve jobs, mediaId, and custom headers on new intent, swap panes, and exit multiview.",
+                     "Fixed monotonic Glide RAM/disk caches (T0 16/32 MB, T1 24/48 MB, T2 32/64 MB, T3 48/100 MB), tightened DeviceTier classification (memClass \u003e= 192 -\u003e T2, totalRam \u003c= 1200 MB -\u003e T0), and added Device Tier Override in TV/Phone Diagnostics with detected/override badge.",
+                     "Enabled S0/E0 Specials end-to-end, guarded tapped episode resume against stale legacy positions with on-hit key migration, and added WatchNext episode extras and canonical deduplication.",
+                     "Preserved imported channel headers, mediaId, recall metadata, and favorite star badge on live zap; persisted VOD playback speed selection.",
+                     "Surfaced named playback error classifications (DTS, HEVC 10-bit, VP9, AV1, Dolby Vision, TLS, Cleartext HTTP, HDR, DRM) in logs, Diagnostics, and the error dialog.",
+                     "Added Android TV startup IptvOrgMetadataEnricher parity, moved fuzzy channel matching off the UI thread, and added Keystore delete-and-retry recovery in SubtitleApiKeyStore and ByokKeyStore."
                  ]
 }
