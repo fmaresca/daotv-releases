@@ -1,15 +1,15 @@
 {
     "schema":  1,
-    "versionCode":  122,
-    "versionName":  "1.53.1",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.1-vc122/DaoTV-v1.53.1-vc122.apk",
-    "sha256":  "0cf6f0b19e3492df5d5822841a5553967b4362074c6b05b99326554aaf2688ca",
-    "sizeBytes":  4696327,
+    "versionCode":  123,
+    "versionName":  "1.53.2",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.2-vc123/DaoTV-v1.53.2-vc123.apk",
+    "sha256":  "fafefac291cafae2eb00060a131ac4d9c9dd462efac76cbb85ca54ddd4fcc379",
+    "sizeBytes":  4697983,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-25",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "TV autoplay hardened: reliable in-place next-episode flow across seasons, cancellable countdown, offline Up Next; phone live TV Stop/exit control. Fire OS 6+ required."
+                     "Autoplay: Play now matches Play Next label, tapped episode wins, race \u0026 cache fixes; phone Stop/PiP polish. Fire OS 6+ required."
                  ]
 }
