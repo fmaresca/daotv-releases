@@ -3,13 +3,13 @@
     "versionCode":  122,
     "versionName":  "1.53.1",
     "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.1-vc122/DaoTV-v1.53.1-vc122.apk",
-    "sha256":  "bfc6d641ba62d950da59a51c8b5e63862672378f5888055a38d64dc8d7c064ed",
-    "sizeBytes":  4690567,
+    "sha256":  "0cf6f0b19e3492df5d5822841a5553967b4362074c6b05b99326554aaf2688ca",
+    "sizeBytes":  4696327,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-25",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Phone: one-tap Stop button returning to Main Menu, PiP Stop action, optional Stop-on-Leave setting, and Android 14/15 gesture Back shutdown."
+                     "TV autoplay hardened: reliable in-place next-episode flow across seasons, cancellable countdown, offline Up Next; phone live TV Stop/exit control. Fire OS 6+ required."
                  ]
 }
