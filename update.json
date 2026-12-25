@@ -1,18 +1,15 @@
 {
     "schema":  1,
-    "versionCode":  121,
-    "versionName":  "1.53.0",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.0-vc121/DaoTV-v1.53.0-vc121.apk",
-    "sha256":  "eec990d102751205854c495b8db90120bf77da7c8a8433960283ac688d050182",
-    "sizeBytes":  4688923,
+    "versionCode":  122,
+    "versionName":  "1.53.1",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.1-vc122/DaoTV-v1.53.1-vc122.apk",
+    "sha256":  "bfc6d641ba62d950da59a51c8b5e63862672378f5888055a38d64dc8d7c064ed",
+    "sizeBytes":  4690567,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-25",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Added typed online subtitle error classification (Offline, DNS, Timeout, TLS, Auth/Quota, Size Exceeded, Not Found) with Diagnostics tracking and forced TV D-pad focus on subtitle menus.",
-                     "Refactored online subtitle downloads to stream directly to temp files under cacheDir/subtitles/ with strict 2 MB raw and 4 MB decompressed zip-bomb limits, automatic partial-file cleanup, and cache pruning (20 files / 10 MB cap).",
-                     "Bundled official Let\u0027s Encrypt ISRG Root X1 anchor (SHA-256 96bcec06...f08c6) via native network_security_config.xml scoped strictly to subtitle and metadata hosts for Fire OS 6 (Android 7.1) — zero pin-sets and base-config unchanged.",
-                     "Bundled OFL 1.1 Noto Sans Thai subset font (20,488 B raw / 11,412 B compressed) applied automatically when Thai subtitles are selected, with crisp 10-foot outline styling and 0.10 bottom padding clearance (preserving ±10s offset)."
+                     "Phone: one-tap Stop button returning to Main Menu, PiP Stop action, optional Stop-on-Leave setting, and Android 14/15 gesture Back shutdown."
                  ]
 }
