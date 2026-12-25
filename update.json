@@ -1,22 +1,18 @@
 {
     "schema":  1,
-    "versionCode":  120,
-    "versionName":  "1.52.3",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.52.3-vc120/DaoTV-v1.52.3-vc120.apk",
-    "sha256":  "729da11d1f8869e83ae48cdb5c4ac06c6d4bc19c10c77a6a2ff18c48d42c99bb",
-    "sizeBytes":  4672247,
+    "versionCode":  121,
+    "versionName":  "1.53.0",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.0-vc121/DaoTV-v1.53.0-vc121.apk",
+    "sha256":  "eec990d102751205854c495b8db90120bf77da7c8a8433960283ac688d050182",
+    "sizeBytes":  4688923,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
-    "publishedAt":  "2026-12-24",
+    "publishedAt":  "2026-12-25",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Applied per-stream scoped HTTP headers (User-Agent, Referer) across Live TV zap, recall, Multiview Pane 2, swap/exit, and alternate-source failover.",
-                     "Cancelled in-flight provider stream-resolve jobs and bumped zapGeneration before direct-URL and imported live channel zaps to prevent late-resolve hijacking.",
-                     "Cleared stale recall state (previousLiveChannel) on onNewIntent().",
-                     "Completed S0/E0 Specials support in deep link parsing and up-next position saving, and switched legacy Continue Watching migration to move-not-copy so stale legacy keys cannot resurrect.",
-                     "Fixed all 42 UTF-8 mojibake UI strings across TV and Phone screens and stripped 4 UTF-8 BOM headers (zero mojibake remaining in source or DEX).",
-                     "Evaluated totalRamMb \u003c= 1200 MB as T0 for all TV devices regardless of isLowRam, cleared Glide memory cache on tier override, and added raw hardware inputs (isLowRam, memClass, totalRam, widthPx) to Diagnostics.",
-                     "Hardened SubtitleApiKeyStore and ByokKeyStore with read/write try/catch and AndroidKeyStore master key alias reset on GeneralSecurityException.",
-                     "Added a StatFs free-space precheck before update downloads (requires at least max(2x APK size, 25 MB))."
+                     "Added typed online subtitle error classification (Offline, DNS, Timeout, TLS, Auth/Quota, Size Exceeded, Not Found) with Diagnostics tracking and forced TV D-pad focus on subtitle menus.",
+                     "Refactored online subtitle downloads to stream directly to temp files under cacheDir/subtitles/ with strict 2 MB raw and 4 MB decompressed zip-bomb limits, automatic partial-file cleanup, and cache pruning (20 files / 10 MB cap).",
+                     "Bundled official Let\u0027s Encrypt ISRG Root X1 anchor (SHA-256 96bcec06...f08c6) via native network_security_config.xml scoped strictly to subtitle and metadata hosts for Fire OS 6 (Android 7.1) — zero pin-sets and base-config unchanged.",
+                     "Bundled OFL 1.1 Noto Sans Thai subset font (20,488 B raw / 11,412 B compressed) applied automatically when Thai subtitles are selected, with crisp 10-foot outline styling and 0.10 bottom padding clearance (preserving ±10s offset)."
                  ]
 }
