@@ -3,13 +3,13 @@
     "versionCode":  125,
     "versionName":  "1.53.4",
     "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.4-vc125/DaoTV-v1.53.4-vc125.apk",
-    "sha256":  "eb14d10d4bd1dbe13c63b6c502550c1c10d8a7a08bc9da92db2b7fc95f74b7c0",
-    "sizeBytes":  4698151,
+    "sha256":  "594eb9a54c384261a4329f7a0f11260d90c9f90edf69a047e58f2aaf9e243255",
+    "sizeBytes":  4698407,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-25",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Phone CW tap/Resume always uses the tapped episode (including S0 Specials), and External Player on TV \u0026 Phone now matches Play/Resume past watched episodes."
+                     "Autoplay: tapped episode wins, external player matches Play Next, Home \u0026 seek return fixes. Fire OS 6+ required."
                  ]
 }
