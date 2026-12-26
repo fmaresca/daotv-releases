@@ -1,15 +1,15 @@
 {
-    "schema":  1,
-    "versionCode":  125,
-    "versionName":  "1.53.4",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.4-vc125/DaoTV-v1.53.4-vc125.apk",
-    "sha256":  "594eb9a54c384261a4329f7a0f11260d90c9f90edf69a047e58f2aaf9e243255",
-    "sizeBytes":  4698407,
-    "minSupportedVersionCode":  0,
-    "mandatory":  false,
-    "publishedAt":  "2026-12-25",
-    "downloaderCode":  "",
-    "whatsNew":  [
-                     "Autoplay: tapped episode wins, external player matches Play Next, Home \u0026 seek return fixes. Fire OS 6+ required."
-                 ]
+  "schema": 1,
+  "versionCode": 126,
+  "versionName": "1.53.5",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.5-vc126/DaoTV-v1.53.5-vc126.apk",
+  "sha256": "b212f4bf07c9f5b53ab20ebc664e60a53052cb5eec0577d1bcdba804fa044168",
+  "sizeBytes": 4701295,
+  "minSupportedVersionCode": 0,
+  "mandatory": false,
+  "publishedAt": "2026-12-26",
+  "downloaderCode": "",
+  "whatsNew": [
+    "Hardening: Thai subtitle cache cap & Fire OS 6 download TLS, autoplay/Watch Next finale polish, DVR storage guard. Fire OS 6+ required."
+  ]
 }
