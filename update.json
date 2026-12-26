@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "versionCode": 126,
-  "versionName": "1.53.5",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.5-vc126/DaoTV-v1.53.5-vc126.apk",
-  "sha256": "b212f4bf07c9f5b53ab20ebc664e60a53052cb5eec0577d1bcdba804fa044168",
-  "sizeBytes": 4701295,
+  "versionCode": 127,
+  "versionName": "1.53.6",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.6-vc127/DaoTV-v1.53.6-vc127.apk",
+  "sha256": "bc45609eeddf32636c7561bef1a98d8fbbf4ec6ab66cc22ead6bb0660d70b79e",
+  "sizeBytes": 4702179,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-26",
   "downloaderCode": "",
   "whatsNew": [
-    "Hardening: Thai subtitle cache cap & Fire OS 6 download TLS, autoplay/Watch Next finale polish, DVR storage guard. Fire OS 6+ required."
+    "Hardening: subtitle cache isolation, Restart & seek-forward fixes, Live TV custom headers, zap dedupe & debounced recall. Fire OS 6+ required."
   ]
 }
