@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 134,
-  "versionName": "1.56.0",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.56.0-vc134/DaoTV-v1.56.0-vc134.apk",
-  "sha256": "d94ac1a2f07d276b8fcea5baf20fc79ffebdaad1b737916115649d8cf304174c",
-  "sizeBytes": 4732011,
+  "versionCode": 135,
+  "versionName": "1.56.1",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.56.1-vc135/DaoTV-v1.56.1-vc135.apk",
+  "sha256": "58a4d9098eb57baf78738e817bbbb41961f5f5b5c1a56232bf823f68b9536d62",
+  "sizeBytes": 4739759,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Playback speed expanded: in-player btnSpeed now includes 1.75x (0.5x, 0.75x, 1.0x, 1.25x, 1.5x, 1.75x, 2.0x) on VOD & local DVR; live edge remains locked at 1.0x.",
-    "Cloud-disable worker hygiene: CloudUploadResumeWorker and CloudBackupWorker now early-return Result.success() while Cloud DVR is disabled (APK size reduced by 2,316 B, 0 GOCSPX- hits in classes.dex).",
-    "Phase 4 foundations (zero new dependencies): added read-only StreamStatsFormatter (resolution, FPS, bitrate, codecs, buffer ms), PlayerUxPreferences helpers (per-channel volume scale stepping, group title counts), and zero-dependency LanPasteServer. Fire OS 6+ required."
+    "Player Tools (long-press Aspect): toggleable read-only Stream Stats Overlay (1s ticker, resolution/FPS/bitrate/codecs/buffer ms), per-channel Volume Offset (100/85/70/50%, VOD 100%), and manual Alternate Streams / Versions picker. Sleep timer expiry now executes stop() + clearMediaItems().",
+    "Display & UX Settings (DVR Settings): TV Overscan / Screen Margin (0%–10% live preview), Show Channel Counts in Groups toggle, and Hold-Left Jump to Top on TV EPG.",
+    "Pure-Kotlin QR + LAN Setup (0 ZXing): long-press Presets (Import M3U) or Settings (Login) for explicit Start/Stop local-LAN paste server (one-time token, 5-min timeout). MainActivity cancels lingering dormant cloud WorkManager jobs. 0 GOCSPX- hits, Fire OS 6+ required."
   ]
 }
