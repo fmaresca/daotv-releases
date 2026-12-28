@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 135,
-  "versionName": "1.56.1",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.56.1-vc135/DaoTV-v1.56.1-vc135.apk",
-  "sha256": "58a4d9098eb57baf78738e817bbbb41961f5f5b5c1a56232bf823f68b9536d62",
-  "sizeBytes": 4739759,
+  "versionCode": 136,
+  "versionName": "1.56.2",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.56.2-vc136/DaoTV-v1.56.2-vc136.apk",
+  "sha256": "d3f5ef902505df988415a5896b974809254f38e4b9763ba40b0ce05a60d2b73a",
+  "sizeBytes": 4740275,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Player Tools (long-press Aspect): toggleable read-only Stream Stats Overlay (1s ticker, resolution/FPS/bitrate/codecs/buffer ms), per-channel Volume Offset (100/85/70/50%, VOD 100%), and manual Alternate Streams / Versions picker. Sleep timer expiry now executes stop() + clearMediaItems().",
-    "Display & UX Settings (DVR Settings): TV Overscan / Screen Margin (0%–10% live preview), Show Channel Counts in Groups toggle, and Hold-Left Jump to Top on TV EPG.",
-    "Pure-Kotlin QR + LAN Setup (0 ZXing): long-press Presets (Import M3U) or Settings (Login) for explicit Start/Stop local-LAN paste server (one-time token, 5-min timeout). MainActivity cancels lingering dormant cloud WorkManager jobs. 0 GOCSPX- hits, Fire OS 6+ required."
+    "QR / LAN Setup hardening (Import M3U long-press Presets / Login long-press Settings): site-local IPv4 bind only (no 0.0.0.0), <= 32 header lines & <= 8 KiB limits (431), <= 8 KiB body (413), 10s deadline, constant-time t= query-param check, auto-close after 10 bad tokens or 1 submit, and lifecycle-safe 5-min main-Handler timeout.",
+    "Overscan padding preservation: original (l, t, r, b) padding is snapshotted in a view tag so returning TV overscan to 0% restores exact padding immediately in the same Activity.",
+    "Dormant cloud hygiene preserved (MainActivity cancels lingering cloud WorkManager jobs; 0 GOCSPX- hits, 0 .so libs, 159.7 KB headroom under 4.9 MB). Fire OS 6+ required."
   ]
 }
