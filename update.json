@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 131,
-  "versionName": "1.54.2",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.54.2-vc131/DaoTV-v1.54.2-vc131.apk",
-  "sha256": "cf848b3d5e3911864f6a8f3af24ddff43201585ae13a16ca1b6b837d7de993fd",
-  "sizeBytes": 4745251,
+  "versionCode": 132,
+  "versionName": "1.54.3",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.54.3-vc132/DaoTV-v1.54.3-vc132.apk",
+  "sha256": "bd46aa64776965d96b5298f960d1db38a32a9bf92ff3ca713518e55dc4ebfa72",
+  "sizeBytes": 4748123,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Upload integrity & universal 401 recovery: shared CloudAuthRetry single force-refresh-retry across all Drive API & backup calls, SHA-256 computed before token fetch, and retryable integrity mismatch cleanup (DELETE corrupt remote, clear session_uri, reset offset=0).",
-    "Android 12–15+ background upload runner: shared CloudUploadQueueRunner (single-runner AtomicBoolean); CloudUploadResumeWorker runs directly inside CoroutineWorker without background FGS loops; CAS SQL guards prevent resurrecting paused/cancelled jobs.",
-    "Security & hardening: fail-closed AES-GCM session_uri encryption, complete sign-out wipe, full activeCall abort tracking, strict bytes=0- Range parsing, fail-closed quota, stale folder 404 self-heal, millisecond backup names with surfaced prune errors, initial-hop cross-host Referer probing & isolated Keystore aliases for SubtitleApiKeyStore/ByokKeyStore. Fire OS 6+ required."
+    "Keystore alias upgrade migration: SubtitleApiKeyStore & ByokKeyStore (*_v2) migrate legacy shared-alias entries into isolated per-store master keys with read-back verification before deleting legacy prefs.",
+    "Synchronous integrity cleanup & complete CAS guards: awaits DELETE on corrupt remote files before clearing session_uri/offset; CAS-guards all queue transitions (aborting side effects on 0 rows); ResumeWorker resets stale rows only inside single-runner lock.",
+    "Single-flight 401 refresh (retryable second 401, no expired token replay, UI quota covered), monotonic sign-out epoch isolation, auto_backup_enabled default OFF, per-job ConcurrentHashMap call registry & Content-Range start-byte validation. Fire OS 6+ required."
   ]
 }
