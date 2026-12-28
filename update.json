@@ -1,15 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 128,
-  "versionName": "1.53.7",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.53.7-vc128/DaoTV-v1.53.7-vc128.apk",
-  "sha256": "050bd6e8b326ee803e99ab76f3d2ef16b72778e548ffe8904cf9eac204766cd5",
-  "sizeBytes": 4704103,
+  "versionCode": 130,
+  "versionName": "1.54.1",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.54.1-vc130/DaoTV-v1.54.1-vc130.apk",
+  "sha256": "86e5b294f868f0906fe54bc27ace24419dc55bb3ba5f529dac1170a2dba82af3",
+  "sizeBytes": 4743435,
   "minSupportedVersionCode": 0,
   "mandatory": false,
-  "publishedAt": "2026-12-27",
+  "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Hardening: unified pane-aware recall + EPG refresh, full zap dedupe, utf8_ Thai subtitle cache isolation & multiview pane-2 failover. Fire OS 6+ required."
+    "Google Drive cloud DVR hardening: mid-upload 401 refresh-retry, server-verified resume offset (bytes */total), strict size + SHA-256 integrity checks, retryable sidecars & streaming buffer reuse.",
+    "Android 15 dataSync FGS compliance: onTimeout() abort + deferred retry, WorkManager boot resume & Wi-Fi/backoff wakeup, and instant OkHttp Call abort on pause/cancel.",
+    "Auto-upload toggle (default OFF) with opt-in consent, real Google Drive delete (single + bulk), full sign-out isolation, encrypted session_uri, redacted toString(), pagination, folder dedupe, case-safe URIs & HTTP 206 Range validation. Fire OS 6+ required."
   ]
 }
