@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 130,
-  "versionName": "1.54.1",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.54.1-vc130/DaoTV-v1.54.1-vc130.apk",
-  "sha256": "86e5b294f868f0906fe54bc27ace24419dc55bb3ba5f529dac1170a2dba82af3",
-  "sizeBytes": 4743435,
+  "versionCode": 131,
+  "versionName": "1.54.2",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.54.2-vc131/DaoTV-v1.54.2-vc131.apk",
+  "sha256": "cf848b3d5e3911864f6a8f3af24ddff43201585ae13a16ca1b6b837d7de993fd",
+  "sizeBytes": 4745251,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Google Drive cloud DVR hardening: mid-upload 401 refresh-retry, server-verified resume offset (bytes */total), strict size + SHA-256 integrity checks, retryable sidecars & streaming buffer reuse.",
-    "Android 15 dataSync FGS compliance: onTimeout() abort + deferred retry, WorkManager boot resume & Wi-Fi/backoff wakeup, and instant OkHttp Call abort on pause/cancel.",
-    "Auto-upload toggle (default OFF) with opt-in consent, real Google Drive delete (single + bulk), full sign-out isolation, encrypted session_uri, redacted toString(), pagination, folder dedupe, case-safe URIs & HTTP 206 Range validation. Fire OS 6+ required."
+    "Upload integrity & universal 401 recovery: shared CloudAuthRetry single force-refresh-retry across all Drive API & backup calls, SHA-256 computed before token fetch, and retryable integrity mismatch cleanup (DELETE corrupt remote, clear session_uri, reset offset=0).",
+    "Android 12–15+ background upload runner: shared CloudUploadQueueRunner (single-runner AtomicBoolean); CloudUploadResumeWorker runs directly inside CoroutineWorker without background FGS loops; CAS SQL guards prevent resurrecting paused/cancelled jobs.",
+    "Security & hardening: fail-closed AES-GCM session_uri encryption, complete sign-out wipe, full activeCall abort tracking, strict bytes=0- Range parsing, fail-closed quota, stale folder 404 self-heal, millisecond backup names with surfaced prune errors, initial-hop cross-host Referer probing & isolated Keystore aliases for SubtitleApiKeyStore/ByokKeyStore. Fire OS 6+ required."
   ]
 }
