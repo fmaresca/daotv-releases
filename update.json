@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 132,
-  "versionName": "1.54.3",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.54.3-vc132/DaoTV-v1.54.3-vc132.apk",
-  "sha256": "bd46aa64776965d96b5298f960d1db38a32a9bf92ff3ca713518e55dc4ebfa72",
-  "sizeBytes": 4748123,
+  "versionCode": 133,
+  "versionName": "1.55.0",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.55.0-vc133/DaoTV-v1.55.0-vc133.apk",
+  "sha256": "468ab2a5914d6c6727a95a3e2efac4a7dbad77dc87b2aadf6e7e93a8fbb82485",
+  "sizeBytes": 4734327,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Keystore alias upgrade migration: SubtitleApiKeyStore & ByokKeyStore (*_v2) migrate legacy shared-alias entries into isolated per-store master keys with read-back verification before deleting legacy prefs.",
-    "Synchronous integrity cleanup & complete CAS guards: awaits DELETE on corrupt remote files before clearing session_uri/offset; CAS-guards all queue transitions (aborting side effects on 0 rows); ResumeWorker resets stale rows only inside single-runner lock.",
-    "Single-flight 401 refresh (retryable second 401, no expired token replay, UI quota covered), monotonic sign-out epoch isolation, auto_backup_enabled default OFF, per-job ConcurrentHashMap call registry & Content-Range start-byte validation. Fire OS 6+ required."
+    "Cloud DVR / Google Drive disabled and baked OAuth client ID/secret removed (0 GOCSPX- hits in classes.dex). Lingering cloud WorkManager jobs auto-cancel on startup/upgrade; local DVR recording, playback, sidecars & local backup remain intact.",
+    "Keystore upgrade safety: SubtitleApiKeyStore & ByokKeyStore (*_v2) attempt legacy migration under both default and isolated master-key aliases (v2 wins) so upgrades from vc130/vc131/vc132 preserve saved API keys.",
+    "Phase 4 foundations: VOD playback speed expanded to 0.5x–2.0x (behind-live-edge support; live edge locked at 1.0x) and PlayerUxPreferences added for per-channel volume scale, TV overscan margins, group channel counts & hold-left jump-to-top. Fire OS 6+ required."
   ]
 }
