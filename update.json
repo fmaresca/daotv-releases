@@ -1,17 +1,17 @@
 {
   "schema": 1,
-  "versionCode": 133,
-  "versionName": "1.55.0",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.55.0-vc133/DaoTV-v1.55.0-vc133.apk",
-  "sha256": "468ab2a5914d6c6727a95a3e2efac4a7dbad77dc87b2aadf6e7e93a8fbb82485",
-  "sizeBytes": 4734327,
+  "versionCode": 134,
+  "versionName": "1.56.0",
+  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.56.0-vc134/DaoTV-v1.56.0-vc134.apk",
+  "sha256": "d94ac1a2f07d276b8fcea5baf20fc79ffebdaad1b737916115649d8cf304174c",
+  "sizeBytes": 4732011,
   "minSupportedVersionCode": 0,
   "mandatory": false,
   "publishedAt": "2026-12-28",
   "downloaderCode": "",
   "whatsNew": [
-    "Cloud DVR / Google Drive disabled and baked OAuth client ID/secret removed (0 GOCSPX- hits in classes.dex). Lingering cloud WorkManager jobs auto-cancel on startup/upgrade; local DVR recording, playback, sidecars & local backup remain intact.",
-    "Keystore upgrade safety: SubtitleApiKeyStore & ByokKeyStore (*_v2) attempt legacy migration under both default and isolated master-key aliases (v2 wins) so upgrades from vc130/vc131/vc132 preserve saved API keys.",
-    "Phase 4 foundations: VOD playback speed expanded to 0.5x–2.0x (behind-live-edge support; live edge locked at 1.0x) and PlayerUxPreferences added for per-channel volume scale, TV overscan margins, group channel counts & hold-left jump-to-top. Fire OS 6+ required."
+    "Playback speed expanded: in-player btnSpeed now includes 1.75x (0.5x, 0.75x, 1.0x, 1.25x, 1.5x, 1.75x, 2.0x) on VOD & local DVR; live edge remains locked at 1.0x.",
+    "Cloud-disable worker hygiene: CloudUploadResumeWorker and CloudBackupWorker now early-return Result.success() while Cloud DVR is disabled (APK size reduced by 2,316 B, 0 GOCSPX- hits in classes.dex).",
+    "Phase 4 foundations (zero new dependencies): added read-only StreamStatsFormatter (resolution, FPS, bitrate, codecs, buffer ms), PlayerUxPreferences helpers (per-channel volume scale stepping, group title counts), and zero-dependency LanPasteServer. Fire OS 6+ required."
   ]
 }
