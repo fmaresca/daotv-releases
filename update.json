@@ -1,17 +1,19 @@
 {
-  "schema": 1,
-  "versionCode": 136,
-  "versionName": "1.56.2",
-  "apkUrl": "https://github.com/fmaresca/daotv-releases/releases/download/v1.56.2-vc136/DaoTV-v1.56.2-vc136.apk",
-  "sha256": "d3f5ef902505df988415a5896b974809254f38e4b9763ba40b0ce05a60d2b73a",
-  "sizeBytes": 4740275,
-  "minSupportedVersionCode": 0,
-  "mandatory": false,
-  "publishedAt": "2026-12-28",
-  "downloaderCode": "",
-  "whatsNew": [
-    "QR / LAN Setup hardening (Import M3U long-press Presets / Login long-press Settings): site-local IPv4 bind only (no 0.0.0.0), <= 32 header lines & <= 8 KiB limits (431), <= 8 KiB body (413), 10s deadline, constant-time t= query-param check, auto-close after 10 bad tokens or 1 submit, and lifecycle-safe 5-min main-Handler timeout.",
-    "Overscan padding preservation: original (l, t, r, b) padding is snapshotted in a view tag so returning TV overscan to 0% restores exact padding immediately in the same Activity.",
-    "Dormant cloud hygiene preserved (MainActivity cancels lingering cloud WorkManager jobs; 0 GOCSPX- hits, 0 .so libs, 159.7 KB headroom under 4.9 MB). Fire OS 6+ required."
-  ]
+    "schema":  1,
+    "versionCode":  137,
+    "versionName":  "1.57.0",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.0-vc137/DaoTV-v1.57.0-vc137.apk",
+    "sha256":  "1d6a1e87b36a017b256feb18f00524ab7b4aef18373e1438ec7bc64e5b0de812",
+    "sizeBytes":  4765103,
+    "minSupportedVersionCode":  0,
+    "mandatory":  false,
+    "publishedAt":  "2026-12-29",
+    "downloaderCode":  "",
+    "whatsNew":  [
+                     "Cloudflare R2 Worker Relay DVR provider (daotv-dvr-relay, TLS-only) with GET /health Test Connection, 10 GB free-tier quota tracking/warning, Browse/Delete R2 recordings, and Range-seek streaming playback.",
+                     "Smart R2 uploads: single PUT for \u003c= 90 MiB; multipart (16 MiB parts, up to 4 concurrent, 3 retries with backoff, persisted resume state, final size verification, abort on unrecoverable failure) for \u003e 90 MiB up to 2 GiB.",
+                     "DVR_API_TOKEN BuildConfig wiring (from local.properties) plus optional Keystore-encrypted runtime override with Phone QR paste and clear 401 messaging.",
+                     "Pre-upload hardware AVC compression (MediaCodec + MediaMuxer MP4, Balanced 720p/2.5 Mbps default, High 1080p/5 Mbps, Small 540p/1.2 Mbps, capability probe with Fire OS 6 fallback, battery/thermal guards, duration/size verification).",
+                     "APK size: 4,765,103 bytes (+24,828 B vs vc136; 134,897 B headroom under 4.9 MB; 0 .so libs). Buffering values and minSdk unchanged."
+                 ]
 }
