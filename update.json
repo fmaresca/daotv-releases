@@ -1,20 +1,19 @@
 {
     "schema":  1,
-    "versionCode":  138,
-    "versionName":  "1.57.1",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.1-vc138/DaoTV-v1.57.1-vc138.apk",
-    "sha256":  "e8c560d8b29c6e159748fe264879c58ad42fe823d2b5c1220fef5d304251e190",
-    "sizeBytes":  4768891,
+    "versionCode":  139,
+    "versionName":  "1.57.2",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.2-vc139/DaoTV-v1.57.2-vc139.apk",
+    "sha256":  "8386abb2954e4fb4922ba731b6c478f648c04c492308d396c7ca1a009eed8885",
+    "sizeBytes":  4768511,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-29",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "P0 Security: Removed baked BuildConfig.DVR_API_TOKEN (empty in all release builds) and added verifyNoBakedDvrToken Gradle build guard. Token getter reads ONLY from Android Keystore EncryptedSharedPreferences (fail-closed Needs Token). 0 baked DVR_API_TOKEN and 0 GOCSPX- hits in release DEX.",
-                     "P1 R2 Relay: Sends explicit x-user-id header (default frank-primary, editable non-secret field in R2 Settings) on every authenticated relay call so ONN 4K Pro, Fire OS 6, and Samsung Galaxy S25 FE share the same R2 prefix.",
-                     "P1 Test Connection: Runs BOTH GET /health and an authenticated GET /dvr/list probe (reporting Auth PASS/401 separately).",
-                     "P1 Hardware Compression: Replaced ByteBuffer MediaCodec copy with a zero-native-lib Surface-to-Surface EGL14/GLES20 SurfaceTexture blit pipeline. Added mandatory non-AAC audio safety fallback, widened duration tolerance (max 2 s or 2%), and double-transcode guard.",
-                     "P2/P3 Hygiene: Distinguished verified R2 quota (from GET /dvr/list) vs offline estimate, added custom relay host confirmation warning, and removed 3 residual Log.d calls in AppUpdateChecker.",
-                     "APK size: 4,768,891 bytes (+3,788 B vs vc137; 131,109 B headroom under 4.9 MB; 0 .so libs). Buffering values and minSdk unchanged."
+                     "Memory \u0026 Glide Trim: Added DaoTvApplication (registered in AndroidManifest.xml) forwarding onTrimMemory(level) and onLowMemory() to Glide.get(this).trimMemory(level) / clearMemory() alongside DeviceCapabilities-scaled DaoGlideModule caps.",
+                     "Fire OS 6 TLS (NSC): Added daotv-dvr-relay.fjmarescaworkersdev.workers.dev, github.com, raw.githubusercontent.com, and objects.githubusercontent.com under @raw/isrg_root_x1 in network_security_config.xml (global cleartextTrafficPermitted=false; loopback only).",
+                     "EPG Focus Preservation: Replaced the 3 residual full-list notifyDataSetChanged() calls in EpgActivity, FavoritesLiveEpgActivity, and PhoneEpgActivity with notifyItemRangeChanged(0, itemCount).",
+                     "Logging Hygiene: Removed all remaining app Log.d calls (0 Log.d/Log.v remain in app/src/main/java) and removed noisy Log.i calls in EpgCategoryHelper, FavoritesRepository, and MediaApiClient.",
+                     "APK size: 4,768,511 bytes (-380 B vs vc138; 131,489 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
