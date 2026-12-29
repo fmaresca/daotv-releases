@@ -1,19 +1,20 @@
 {
     "schema":  1,
-    "versionCode":  137,
-    "versionName":  "1.57.0",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.0-vc137/DaoTV-v1.57.0-vc137.apk",
-    "sha256":  "1d6a1e87b36a017b256feb18f00524ab7b4aef18373e1438ec7bc64e5b0de812",
-    "sizeBytes":  4765103,
+    "versionCode":  138,
+    "versionName":  "1.57.1",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.1-vc138/DaoTV-v1.57.1-vc138.apk",
+    "sha256":  "e8c560d8b29c6e159748fe264879c58ad42fe823d2b5c1220fef5d304251e190",
+    "sizeBytes":  4768891,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-29",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Cloudflare R2 Worker Relay DVR provider (daotv-dvr-relay, TLS-only) with GET /health Test Connection, 10 GB free-tier quota tracking/warning, Browse/Delete R2 recordings, and Range-seek streaming playback.",
-                     "Smart R2 uploads: single PUT for \u003c= 90 MiB; multipart (16 MiB parts, up to 4 concurrent, 3 retries with backoff, persisted resume state, final size verification, abort on unrecoverable failure) for \u003e 90 MiB up to 2 GiB.",
-                     "DVR_API_TOKEN BuildConfig wiring (from local.properties) plus optional Keystore-encrypted runtime override with Phone QR paste and clear 401 messaging.",
-                     "Pre-upload hardware AVC compression (MediaCodec + MediaMuxer MP4, Balanced 720p/2.5 Mbps default, High 1080p/5 Mbps, Small 540p/1.2 Mbps, capability probe with Fire OS 6 fallback, battery/thermal guards, duration/size verification).",
-                     "APK size: 4,765,103 bytes (+24,828 B vs vc136; 134,897 B headroom under 4.9 MB; 0 .so libs). Buffering values and minSdk unchanged."
+                     "P0 Security: Removed baked BuildConfig.DVR_API_TOKEN (empty in all release builds) and added verifyNoBakedDvrToken Gradle build guard. Token getter reads ONLY from Android Keystore EncryptedSharedPreferences (fail-closed Needs Token). 0 baked DVR_API_TOKEN and 0 GOCSPX- hits in release DEX.",
+                     "P1 R2 Relay: Sends explicit x-user-id header (default frank-primary, editable non-secret field in R2 Settings) on every authenticated relay call so ONN 4K Pro, Fire OS 6, and Samsung Galaxy S25 FE share the same R2 prefix.",
+                     "P1 Test Connection: Runs BOTH GET /health and an authenticated GET /dvr/list probe (reporting Auth PASS/401 separately).",
+                     "P1 Hardware Compression: Replaced ByteBuffer MediaCodec copy with a zero-native-lib Surface-to-Surface EGL14/GLES20 SurfaceTexture blit pipeline. Added mandatory non-AAC audio safety fallback, widened duration tolerance (max 2 s or 2%), and double-transcode guard.",
+                     "P2/P3 Hygiene: Distinguished verified R2 quota (from GET /dvr/list) vs offline estimate, added custom relay host confirmation warning, and removed 3 residual Log.d calls in AppUpdateChecker.",
+                     "APK size: 4,768,891 bytes (+3,788 B vs vc137; 131,109 B headroom under 4.9 MB; 0 .so libs). Buffering values and minSdk unchanged."
                  ]
 }
