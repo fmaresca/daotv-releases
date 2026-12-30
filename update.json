@@ -1,19 +1,18 @@
 {
     "schema":  1,
-    "versionCode":  141,
-    "versionName":  "1.57.4",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.4-vc141/DaoTV-v1.57.4-vc141.apk",
-    "sha256":  "4266faaee500e9538d0c76aee4565085ec9d54721c87f6b3e564281432d5169a",
-    "sizeBytes":  4769555,
+    "versionCode":  142,
+    "versionName":  "1.57.5",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.5-vc142/DaoTV-v1.57.5-vc142.apk",
+    "sha256":  "e66425654148e7232de31249c0849b1bc466df828114d2169b125dca89381605",
+    "sizeBytes":  4769751,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-29",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Channel Zap Hidden \u0026 Sort Parity: Live TV zap list now passes ChannelPreferencesRepository.getHiddenChannelIds() into LiveZapListBuilder and applies user sort mode (A_TO_Z / FAVORITES_FIRST).",
-                     "Multiview Secondary ABR Cap: Applied secondary-only TrackSelectionParameters resolution/bitrate cap on player2 (960x540 / 1.8 Mbps on T1, 1280x720 / 3.0 Mbps on T2/T3) without touching DefaultLoadControl.",
-                     "Memory-Tier EPG Cache Trim: Added EpgCategoryHelper.trimInMemoryCaches() wired into DaoTvApplication for TRIM_MEMORY_COMPLETE and onLowMemory() (normal app switches keep Glide and EPG warm).",
-                     "Verified already landed: Subtitle cache prune bound (20 files / 10 MiB oldest-first) and deterministic search deduplication.",
-                     "APK size: 4,769,555 bytes (+612 B vs vc140; 130,445 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Multiview Secondary ABR Cap (Single Source of Truth): Removed competing pre-call cap in player2 init and made applyAbrCapPreference(player) the single source of truth. Secondary pane clamps every preset via minOf against its tier ceiling (T0/T1 -\u003e 960x540 / 1.8 Mbps, T2/T3 -\u003e 1280x720 / 3.0 Mbps), preserving Data Saver and fixing the T0 fallthrough. player1 and DefaultLoadControl remain untouched.",
+                     "Memory Trim Completeness: Updated EpgCategoryHelper.trimInMemoryCaches() to also clear GlobalSearchHelper\u0027s mirrored provider channel cache (retaining tiny cachedTags to avoid extra HTTP calls).",
+                     "EPG Focus Preservation: Confirmed 0 notifyDataSetChanged() calls in EpgActivity, FavoritesLiveEpgActivity, and PhoneEpgActivity (notifyItemRangeChanged verified in release mapping.txt).",
+                     "APK size: 4,769,751 bytes (+196 B vs vc141; 130,249 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
