@@ -1,20 +1,17 @@
 {
     "schema":  1,
-    "versionCode":  145,
-    "versionName":  "1.57.8",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.8-vc145/DaoTV-v1.57.8-vc145.apk",
-    "sha256":  "37468712c522df02a10b37be6a4b905ae04c5fdb05dea763191f2282a42dbcbf",
-    "sizeBytes":  4771575,
+    "versionCode":  146,
+    "versionName":  "1.57.9",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.9-vc146/DaoTV-v1.57.9-vc146.apk",
+    "sha256":  "c4173245e2130895e0db0b78f630ab06c3cf91add760b34f8b2cef446cb0c2d3",
+    "sizeBytes":  4773667,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-30",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Local-Only Favorites Default ON: FallbackPreferences.isLocalFavoritesCacheEnabled() default changed from false to true (existing toggle preserved).",
-                     "All-Channel FAVORITES_FIRST Parity \u0026 Deterministic sortOrder: sorts by isFavorite -\u003e isPinned -\u003e sortOrder -\u003e title (case-insensitive) -\u003e id. New live favorites assign max live sortOrder + 1.",
-                     "Legacy Favorites Migration Fix: FavoriteRecord.sortOrder changed to nullable Int? = null so legacy vc142/vc143 JSON files missing sortOrder never silently deserialize as 0.",
-                     "Deep-Link Trust Separation: unsigned auto-allow restricted to provider hosts; unsigned imported M3U hosts require explicit confirmation; unknown hosts / non-http(s) rejected.",
-                     "Security \u0026 Scoped Storage: removed ?token= fallback from MediaApiClient.getTags() (0 ?token=/\u0026token=) and removed deprecated getExternalStoragePublicDirectory(DIRECTORY_DOWNLOADS) from ThaiSubtitleManager.",
-                     "APK size: 4,771,575 bytes (+312 B vs vc144; 128,425 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN; 0 Log.d/Log.v). Buffering values and minSdk unchanged."
+                     "Jump Back In (Last-Watched Live): Added JumpBackInStore persisting last-watched live channel locally on live channel switches in PlaybackActivity.",
+                     "Now \u0026 Next Progress Bars: Added pure-Kotlin progress math and EpgSanitizer.nextProgram(); wired inline progress bar + remaining time into FavoritesLiveEpgActivity programme headers with zero extra network fetches.",
+                     "APK size: 4,773,667 bytes (+2,092 B vs vc145; 126,333 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
