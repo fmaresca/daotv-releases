@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "versionCode":  147,
-    "versionName":  "1.57.10",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.10-vc147/DaoTV-v1.57.10-vc147.apk",
-    "sha256":  "5c4bb9cb8ffe81905419d45fee2dc2cf6992f0930fb90a28c047bc3643ed4e8d",
-    "sizeBytes":  4775495,
+    "versionCode":  148,
+    "versionName":  "1.57.11",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.11-vc148/DaoTV-v1.57.11-vc148.apk",
+    "sha256":  "1f013c1b0e7547a02acc6b71fd19480e4ce3bf73e0e0c735a66a472813b94b31",
+    "sizeBytes":  4775479,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-30",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Live Sports Now \u0026 Sports Mode Toggle: Added LiveSportsHelper filtering cached EPG groups for currently airing sports channels (zero extra network fetch) with Sports Mode toggle persistence.",
-                     "Settings Entry Point: Added Live Sports Now \u0026 Sports Mode dialog in DvrSchedulerActivity Settings (D-pad and touch friendly, 1-click live tune with remaining time).",
-                     "APK size: 4,775,495 bytes (+1,828 B vs vc146; 124,505 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Audio-Only Mode: Added PlayerExtrasHelper.applyAudioOnly and wired an Audio-Only / Video ON toggle inside PlaybackActivity\u0027s Quality dialog (zero LoadControl impact; Stop Live TV teardown and PiP/DVR isolation intact).",
+                     "Bounded Reconnect \u0026 Health Badge Helpers: Added pure-Kotlin PlayerExtrasHelper reconnect backoff (max 3 attempts, 1.5s/3s/6s capped at 12s) and read-only formatHealthBadge().",
+                     "APK size: 4,775,479 bytes (-16 B vs vc147; 124,521 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
