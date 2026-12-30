@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "versionCode":  146,
-    "versionName":  "1.57.9",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.9-vc146/DaoTV-v1.57.9-vc146.apk",
-    "sha256":  "c4173245e2130895e0db0b78f630ab06c3cf91add760b34f8b2cef446cb0c2d3",
-    "sizeBytes":  4773667,
+    "versionCode":  147,
+    "versionName":  "1.57.10",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.10-vc147/DaoTV-v1.57.10-vc147.apk",
+    "sha256":  "5c4bb9cb8ffe81905419d45fee2dc2cf6992f0930fb90a28c047bc3643ed4e8d",
+    "sizeBytes":  4775495,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-30",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Jump Back In (Last-Watched Live): Added JumpBackInStore persisting last-watched live channel locally on live channel switches in PlaybackActivity.",
-                     "Now \u0026 Next Progress Bars: Added pure-Kotlin progress math and EpgSanitizer.nextProgram(); wired inline progress bar + remaining time into FavoritesLiveEpgActivity programme headers with zero extra network fetches.",
-                     "APK size: 4,773,667 bytes (+2,092 B vs vc145; 126,333 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Live Sports Now \u0026 Sports Mode Toggle: Added LiveSportsHelper filtering cached EPG groups for currently airing sports channels (zero extra network fetch) with Sports Mode toggle persistence.",
+                     "Settings Entry Point: Added Live Sports Now \u0026 Sports Mode dialog in DvrSchedulerActivity Settings (D-pad and touch friendly, 1-click live tune with remaining time).",
+                     "APK size: 4,775,495 bytes (+1,828 B vs vc146; 124,505 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
