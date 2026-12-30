@@ -1,18 +1,18 @@
 {
     "schema":  1,
-    "versionCode":  142,
-    "versionName":  "1.57.5",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.5-vc142/DaoTV-v1.57.5-vc142.apk",
-    "sha256":  "e66425654148e7232de31249c0849b1bc466df828114d2169b125dca89381605",
-    "sizeBytes":  4769751,
+    "versionCode":  143,
+    "versionName":  "1.57.6",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.6-vc143/DaoTV-v1.57.6-vc143.apk",
+    "sha256":  "65749a03b9cefaff161cb1658ec760970e22b13b409d7aea5fc377de9870d6d1",
+    "sizeBytes":  4769327,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-29",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Multiview Secondary ABR Cap (Single Source of Truth): Removed competing pre-call cap in player2 init and made applyAbrCapPreference(player) the single source of truth. Secondary pane clamps every preset via minOf against its tier ceiling (T0/T1 -\u003e 960x540 / 1.8 Mbps, T2/T3 -\u003e 1280x720 / 3.0 Mbps), preserving Data Saver and fixing the T0 fallthrough. player1 and DefaultLoadControl remain untouched.",
-                     "Memory Trim Completeness: Updated EpgCategoryHelper.trimInMemoryCaches() to also clear GlobalSearchHelper\u0027s mirrored provider channel cache (retaining tiny cachedTags to avoid extra HTTP calls).",
-                     "EPG Focus Preservation: Confirmed 0 notifyDataSetChanged() calls in EpgActivity, FavoritesLiveEpgActivity, and PhoneEpgActivity (notifyItemRangeChanged verified in release mapping.txt).",
-                     "APK size: 4,769,751 bytes (+196 B vs vc141; 130,249 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Deep-Link streamUrl Fail-Closed Allowlist: PlaybackDeepLinkActivity now allows only configured provider hosts, imported M3U channel hosts, or signed internal HMAC tokens — rejecting arbitrary untrusted external streamUrls.",
+                     "Favorites Ordering Parity (Imported M3U): FAVORITES_FIRST live zap sorting now resolves ImportedChannel.generateId(streamUrl) for streamId \u003c= 0 channels and sorts with String.CASE_INSENSITIVE_ORDER matching FavoritesRepository.",
+                     "Verified Already Landed: LanPasteServer header/body/attempt caps + MessageDigest.isEqual + timeouts; FavoritesLiveEpgActivity focus-safe notifyItemRangeChanged/notifyItemChanged (0 notifyDataSetChanged); Multiview applyAbrCapPreference single source of truth; DaoGlideModule per-tier caps; EpgCategoryHelper.trimInMemoryCaches().",
+                     "APK size: 4,769,327 bytes (-424 B vs vc142; 130,673 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
