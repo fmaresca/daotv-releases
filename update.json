@@ -1,19 +1,19 @@
 {
     "schema":  1,
-    "versionCode":  140,
-    "versionName":  "1.57.3",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.3-vc140/DaoTV-v1.57.3-vc140.apk",
-    "sha256":  "4b98685e47b537e2e73a673608178d8fe239b5b22f46d62b89ebcfdbbd305647",
-    "sizeBytes":  4768943,
+    "versionCode":  141,
+    "versionName":  "1.57.4",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.4-vc141/DaoTV-v1.57.4-vc141.apk",
+    "sha256":  "4266faaee500e9538d0c76aee4565085ec9d54721c87f6b3e564281432d5169a",
+    "sizeBytes":  4769555,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-29",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Fixed DaoTvApplication.onTrimMemory(level): changed clearMemory() condition to (level == TRIM_MEMORY_RUNNING_CRITICAL || level \u003e= TRIM_MEMORY_COMPLETE) so normal app switches keep Glide thumbnails warm.",
-                     "Fixed DvrHardwareCompressor SurfaceTexture Looper safety (Fire OS 6 / API 25): bound setOnFrameAvailableListener to a dedicated HandlerThread (DvrEglFrameThread) with quitSafely() on release.",
-                     "Added hard 9.5 GiB auto-pause quota gate in Cloudflare R2 upload preflight (QUOTA_AUTO_PAUSE_BYTES) to pause uploads before exhausting the 10 GB free tier.",
-                     "Verified compiled NSC contains exact relay host daotv-dvr-relay.fjmarescaworkersdev.workers.dev (no leading slashes; AXML 0x2F/0x2F is the 47-byte length prefix), GitHub domains, and bundled ISRG Root X1.",
-                     "APK size: 4,768,943 bytes (+432 B vs vc139; 131,057 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Channel Zap Hidden \u0026 Sort Parity: Live TV zap list now passes ChannelPreferencesRepository.getHiddenChannelIds() into LiveZapListBuilder and applies user sort mode (A_TO_Z / FAVORITES_FIRST).",
+                     "Multiview Secondary ABR Cap: Applied secondary-only TrackSelectionParameters resolution/bitrate cap on player2 (960x540 / 1.8 Mbps on T1, 1280x720 / 3.0 Mbps on T2/T3) without touching DefaultLoadControl.",
+                     "Memory-Tier EPG Cache Trim: Added EpgCategoryHelper.trimInMemoryCaches() wired into DaoTvApplication for TRIM_MEMORY_COMPLETE and onLowMemory() (normal app switches keep Glide and EPG warm).",
+                     "Verified already landed: Subtitle cache prune bound (20 files / 10 MiB oldest-first) and deterministic search deduplication.",
+                     "APK size: 4,769,555 bytes (+612 B vs vc140; 130,445 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
