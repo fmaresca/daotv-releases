@@ -1,19 +1,19 @@
 {
     "schema":  1,
-    "versionCode":  139,
-    "versionName":  "1.57.2",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.2-vc139/DaoTV-v1.57.2-vc139.apk",
-    "sha256":  "8386abb2954e4fb4922ba731b6c478f648c04c492308d396c7ca1a009eed8885",
-    "sizeBytes":  4768511,
+    "versionCode":  140,
+    "versionName":  "1.57.3",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.3-vc140/DaoTV-v1.57.3-vc140.apk",
+    "sha256":  "4b98685e47b537e2e73a673608178d8fe239b5b22f46d62b89ebcfdbbd305647",
+    "sizeBytes":  4768943,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-29",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Memory \u0026 Glide Trim: Added DaoTvApplication (registered in AndroidManifest.xml) forwarding onTrimMemory(level) and onLowMemory() to Glide.get(this).trimMemory(level) / clearMemory() alongside DeviceCapabilities-scaled DaoGlideModule caps.",
-                     "Fire OS 6 TLS (NSC): Added daotv-dvr-relay.fjmarescaworkersdev.workers.dev, github.com, raw.githubusercontent.com, and objects.githubusercontent.com under @raw/isrg_root_x1 in network_security_config.xml (global cleartextTrafficPermitted=false; loopback only).",
-                     "EPG Focus Preservation: Replaced the 3 residual full-list notifyDataSetChanged() calls in EpgActivity, FavoritesLiveEpgActivity, and PhoneEpgActivity with notifyItemRangeChanged(0, itemCount).",
-                     "Logging Hygiene: Removed all remaining app Log.d calls (0 Log.d/Log.v remain in app/src/main/java) and removed noisy Log.i calls in EpgCategoryHelper, FavoritesRepository, and MediaApiClient.",
-                     "APK size: 4,768,511 bytes (-380 B vs vc138; 131,489 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Fixed DaoTvApplication.onTrimMemory(level): changed clearMemory() condition to (level == TRIM_MEMORY_RUNNING_CRITICAL || level \u003e= TRIM_MEMORY_COMPLETE) so normal app switches keep Glide thumbnails warm.",
+                     "Fixed DvrHardwareCompressor SurfaceTexture Looper safety (Fire OS 6 / API 25): bound setOnFrameAvailableListener to a dedicated HandlerThread (DvrEglFrameThread) with quitSafely() on release.",
+                     "Added hard 9.5 GiB auto-pause quota gate in Cloudflare R2 upload preflight (QUOTA_AUTO_PAUSE_BYTES) to pause uploads before exhausting the 10 GB free tier.",
+                     "Verified compiled NSC contains exact relay host daotv-dvr-relay.fjmarescaworkersdev.workers.dev (no leading slashes; AXML 0x2F/0x2F is the 47-byte length prefix), GitHub domains, and bundled ISRG Root X1.",
+                     "APK size: 4,768,943 bytes (+432 B vs vc139; 131,057 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
