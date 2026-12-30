@@ -1,18 +1,18 @@
 {
     "schema":  1,
-    "versionCode":  143,
-    "versionName":  "1.57.6",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.6-vc143/DaoTV-v1.57.6-vc143.apk",
-    "sha256":  "65749a03b9cefaff161cb1658ec760970e22b13b409d7aea5fc377de9870d6d1",
-    "sizeBytes":  4769327,
+    "versionCode":  144,
+    "versionName":  "1.57.7",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.7-vc144/DaoTV-v1.57.7-vc144.apk",
+    "sha256":  "ec8cfc5d918f5eb137eedeeaf76a02d0e0e7e97d75f0bbef9ed295b1d785c385",
+    "sizeBytes":  4771263,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
-    "publishedAt":  "2026-12-29",
+    "publishedAt":  "2026-12-30",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Deep-Link streamUrl Fail-Closed Allowlist: PlaybackDeepLinkActivity now allows only configured provider hosts, imported M3U channel hosts, or signed internal HMAC tokens — rejecting arbitrary untrusted external streamUrls.",
-                     "Favorites Ordering Parity (Imported M3U): FAVORITES_FIRST live zap sorting now resolves ImportedChannel.generateId(streamUrl) for streamId \u003c= 0 channels and sorts with String.CASE_INSENSITIVE_ORDER matching FavoritesRepository.",
-                     "Verified Already Landed: LanPasteServer header/body/attempt caps + MessageDigest.isEqual + timeouts; FavoritesLiveEpgActivity focus-safe notifyItemRangeChanged/notifyItemChanged (0 notifyDataSetChanged); Multiview applyAbrCapPreference single source of truth; DaoGlideModule per-tier caps; EpgCategoryHelper.trimInMemoryCaches().",
-                     "APK size: 4,769,327 bytes (-424 B vs vc142; 130,673 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Pinned Favorites + Reorder: Added backward-compatible pinned and sortOrder fields to FavoriteRecord, togglePinned(), moveFavoriteUp() / moveFavoriteDown(), and canonicalLiveComparator() (pinned DESC -\u003e sortOrder ASC -\u003e title ASC -\u003e id ASC).",
+                     "Favorites Live EPG Menu: Added Pin to Top / Unpin, Move Up, and Move Down actions in FavoritesLiveEpgActivity long-press menu (D-pad and touch friendly).",
+                     "Zap Parity: Wired FAVORITES_FIRST live zap sorting in PlaybackActivity to respect pinned and sortOrder (including imported M3U channels with streamId \u003c= 0).",
+                     "APK size: 4,771,263 bytes (+1,936 B vs vc143; 128,737 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
