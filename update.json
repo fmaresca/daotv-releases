@@ -1,13 +1,18 @@
 {
-    "versionCode":  152,
-    "versionName":  "1.57.15",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.15-vc152/DaoTV-v1.57.15-vc152.apk",
-    "sizeBytes":  4783027,
-    "sha256":  "e563e0ec697665798764413de92584eac40e976fd7da85f8c40847cc65742f44",
+    "schema":  1,
+    "versionCode":  153,
+    "versionName":  "1.57.16",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.16-vc153/DaoTV-v1.57.16-vc153.apk",
+    "sha256":  "cf98549f747b7d0184c7aef291e279dc89c729a04b1ee88173066a3266ac6739",
+    "sizeBytes":  4844512,
+    "minSupportedVersionCode":  0,
+    "mandatory":  false,
+    "publishedAt":  "2026-12-31T15:52:00Z",
+    "downloaderCode":  "",
     "whatsNew":  [
-                     "Fixed CustomChannelGroupsStore async write-behind race using an in-memory snapshot updated synchronously before background AtomicFile writes",
-                     "Extended Extra-Large 1.25x Low-Vision scaling to VideoDetails, PhoneDetails, PhoneSearch, ScopedSearch, ImportM3u, and Login activities, with onResume recreate refresh",
-                     "Cancelled pending PlaybackActivity reconnect runnables on channel switch, player release, onStop, and onDestroy (3-attempt cap \u0026 Audio-Only intact)",
-                     "Stripped dormant Google Drive v3 HTTP endpoints (keeping Cloudflare R2 untouched and worker tombstones intact)"
+                     "Bundled US English Free TV Master M3U (1,189 HTTPS streams, 100% tvg-id, 98.1% HTTPS logos, 11 normalized groups) as an offline-ready one-tap preset in Import M3U",
+                     "Extended PlaylistHealthRefreshWorker with 24h staleness gate, ETag/304 conditional GET, and safe merge preserving Favorites, Custom Channel Groups, and lastGood streams",
+                     "Raised APK size budget to 5,100,000 B (vc153: 4,844,512 B, 255,488 B headroom)",
+                     "Restored schema:1 in update.json manifest so in-app auto and manual update checks recognize new releases reliably"
                  ]
 }
