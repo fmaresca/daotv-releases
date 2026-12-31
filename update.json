@@ -1,17 +1,15 @@
 {
-    "schema":  1,
-    "versionCode":  150,
-    "versionName":  "1.57.13",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.13-vc150/DaoTV-v1.57.13-vc150.apk",
-    "sha256":  "b3e64a059f0ca6bc14c06637a20397452b62ff64c6ad9f812ba973d5629db792",
-    "sizeBytes":  4778903,
-    "minSupportedVersionCode":  0,
-    "mandatory":  false,
-    "publishedAt":  "2026-12-30",
-    "downloaderCode":  "",
+    "versionCode":  151,
+    "versionName":  "1.57.14",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.14-vc151/DaoTV-v1.57.14-vc151.apk",
+    "sizeBytes":  4783899,
+    "sha256":  "fc8d010a1ff270c75856499dc8bf216278a71b85b2c6a96e71e6d74182ba0e6d",
     "whatsNew":  [
-                     "Custom Channel Groups: Added CustomChannelGroupsStore (app-private custom_channel_groups.json) with full CRUD and reorder (move up/down) plus D-pad/touch manager dialog.",
-                     "Settings Entry Point: Added Custom Channel Groups button in DvrSchedulerActivity Settings.",
-                     "APK size: 4,778,903 bytes (+2,672 B vs vc149; 121,097 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "Hardened Custom Channel Groups (AtomicFile writes, corrupt-file quarantine, single-lock CRUD, duplicate-name rejection) with channel assignment menus and Live/EPG consumers",
+                     "Wired Jump Back In entry on TV Home and Phone Home (off-main-thread load with programme remaining time)",
+                     "Wired Sports Mode filter across Live Categories, TV EPG, and Phone EPG",
+                     "Applied Extra-Large 1.25x Low-Vision scaling app-wide via attachBaseContext with immediate recreate on toggle",
+                     "Wired 3-attempt reconnect policy in PlaybackActivity (Audio-Only toggle confirmed active)",
+                     "Removed dormant Google Drive resumable upload URL and CloudUploadResumeWorker enqueue calls"
                  ]
 }
