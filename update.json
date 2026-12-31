@@ -1,17 +1,17 @@
 {
     "schema":  1,
-    "versionCode":  148,
-    "versionName":  "1.57.11",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.11-vc148/DaoTV-v1.57.11-vc148.apk",
-    "sha256":  "1f013c1b0e7547a02acc6b71fd19480e4ce3bf73e0e0c735a66a472813b94b31",
-    "sizeBytes":  4775479,
+    "versionCode":  149,
+    "versionName":  "1.57.12",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.12-vc149/DaoTV-v1.57.12-vc149.apk",
+    "sha256":  "14d1d0e848983b7632be981e0d4cee4ae33c6964d33258dd708b31305b55453b",
+    "sizeBytes":  4776231,
     "minSupportedVersionCode":  0,
     "mandatory":  false,
     "publishedAt":  "2026-12-30",
     "downloaderCode":  "",
     "whatsNew":  [
-                     "Audio-Only Mode: Added PlayerExtrasHelper.applyAudioOnly and wired an Audio-Only / Video ON toggle inside PlaybackActivity\u0027s Quality dialog (zero LoadControl impact; Stop Live TV teardown and PiP/DVR isolation intact).",
-                     "Bounded Reconnect \u0026 Health Badge Helpers: Added pure-Kotlin PlayerExtrasHelper reconnect backoff (max 3 attempts, 1.5s/3s/6s capped at 12s) and read-only formatHealthBadge().",
-                     "APK size: 4,775,479 bytes (-16 B vs vc147; 124,521 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
+                     "TV Remote Shortcuts Help: Added AccessibilityShortcutsHelper.showRemoteShortcutsDialog() in Settings documenting DaoTV\u0027s real D-pad/remote shortcuts.",
+                     "Extra-Large / Low-Vision Mode: Added persisted toggle (1.25x text scale multiplier) in Settings (D-pad and touch friendly).",
+                     "APK size: 4,776,231 bytes (+752 B vs vc148; 123,769 B headroom under 4.9 MB; 0 .so libs; 0 GOCSPX-; 0 baked DVR_API_TOKEN). Buffering values and minSdk unchanged."
                  ]
 }
