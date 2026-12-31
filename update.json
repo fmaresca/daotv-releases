@@ -1,15 +1,13 @@
 {
-    "versionCode":  151,
-    "versionName":  "1.57.14",
-    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.14-vc151/DaoTV-v1.57.14-vc151.apk",
-    "sizeBytes":  4783899,
-    "sha256":  "fc8d010a1ff270c75856499dc8bf216278a71b85b2c6a96e71e6d74182ba0e6d",
+    "versionCode":  152,
+    "versionName":  "1.57.15",
+    "apkUrl":  "https://github.com/fmaresca/daotv-releases/releases/download/v1.57.15-vc152/DaoTV-v1.57.15-vc152.apk",
+    "sizeBytes":  4783027,
+    "sha256":  "e563e0ec697665798764413de92584eac40e976fd7da85f8c40847cc65742f44",
     "whatsNew":  [
-                     "Hardened Custom Channel Groups (AtomicFile writes, corrupt-file quarantine, single-lock CRUD, duplicate-name rejection) with channel assignment menus and Live/EPG consumers",
-                     "Wired Jump Back In entry on TV Home and Phone Home (off-main-thread load with programme remaining time)",
-                     "Wired Sports Mode filter across Live Categories, TV EPG, and Phone EPG",
-                     "Applied Extra-Large 1.25x Low-Vision scaling app-wide via attachBaseContext with immediate recreate on toggle",
-                     "Wired 3-attempt reconnect policy in PlaybackActivity (Audio-Only toggle confirmed active)",
-                     "Removed dormant Google Drive resumable upload URL and CloudUploadResumeWorker enqueue calls"
+                     "Fixed CustomChannelGroupsStore async write-behind race using an in-memory snapshot updated synchronously before background AtomicFile writes",
+                     "Extended Extra-Large 1.25x Low-Vision scaling to VideoDetails, PhoneDetails, PhoneSearch, ScopedSearch, ImportM3u, and Login activities, with onResume recreate refresh",
+                     "Cancelled pending PlaybackActivity reconnect runnables on channel switch, player release, onStop, and onDestroy (3-attempt cap \u0026 Audio-Only intact)",
+                     "Stripped dormant Google Drive v3 HTTP endpoints (keeping Cloudflare R2 untouched and worker tombstones intact)"
                  ]
 }
